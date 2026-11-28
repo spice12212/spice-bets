@@ -7780,3 +7780,291 @@ stamp|publishDate|reportType|postedTime|team|opp|player|status|prevStatus|exempt
 2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #96 Joshua Coleman|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
 2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #97 Myles Hancock|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
 2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #99 Kendrick Gilbert|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:00:00|Cincinnati|BYU|OLB #5 Marqavious Saboor|Out|Probable|NonExempt|change|2026-11-28|Provo, UT|14:30:00|B12|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:00:00|Cincinnati|BYU|ILB #12 Filip Maciorowski|Available|Probable|NonExempt|change|2026-11-28|Provo, UT|14:30:00|B12|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:00:00|BYU|Cincinnati|TE #2 Roger Saleapaga II|Out|Doubtful|NonExempt|change|2026-11-28|Provo, UT|14:30:00|B12|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:00:00|BYU|Cincinnati|LB #16 Isaiah Glasker|Game Time Decision|Doubtful|NonExempt|change|2026-11-28|Provo, UT|14:30:00|B12|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|15:45:00|Kansas|Oklahoma State|OL #51 Kasen Carpenter|Game Time Decision|Probable|NonExempt|change|2026-11-28|Stillwater, OK|17:15:00|B12|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|15:45:00|Oklahoma State|Kansas|LB #3 Tate Romney|Game Time Decision|Doubtful|NonExempt|change|2026-11-28|Stillwater, OK|17:15:00|B12|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|15:45:00|Oklahoma State|Kansas|S #47 Harrison Dempsey|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Stillwater, OK|17:15:00|B12|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|15:45:00|Oklahoma State|Kansas|DT #88 Landon Dean|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Stillwater, OK|17:15:00|B12|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:45:00|Oklahoma|Missouri|WR #3 Parker Livingstone|Available|Probable|NonExempt|change|2026-11-28|Columbia, MO|15:15:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:45:00|Oklahoma|Missouri|OL #76 E'Marion Harris|Out|Doubtful|NonExempt|change|2026-11-28|Columbia, MO|15:15:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:45:00|Oklahoma|Missouri|DL #94 Kenny Ozowalu|Available|Probable|NonExempt|change|2026-11-28|Columbia, MO|15:15:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:45:00|Missouri|Oklahoma|LS #49 Brett Le Blanc|Out|Questionable|NonExempt|change|2026-11-28|Columbia, MO|15:15:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Tennessee|Vanderbilt|LB #7 Arion Carter|Available|Questionable|NonExempt|change|2026-11-28|Nashville, TN|18:00:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Tennessee|Vanderbilt|RB #18 DeSean Bishop|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Nashville, TN|18:00:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Vanderbilt|Tennessee|OL #51 Clinton Azubuike|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Nashville, TN|18:00:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:00:00|Auburn|Alabama|QB #17 Byrum Brown|Available|Probable|NonExempt|change|2026-11-28|Tuscaloosa, AL|18:30:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:00:00|Alabama|Auburn|DL #1 Devan Thompkins|Game Time Decision|Probable|NonExempt|change|2026-11-28|Tuscaloosa, AL|18:30:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:00:00|Alabama|Auburn|LB #7 Caleb Woodson|Game Time Decision|Probable|NonExempt|change|2026-11-28|Tuscaloosa, AL|18:30:00|SEC|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|UCLA|USC|LB #9 Jalen Woods|Out|Doubtful|NonExempt|change|2026-11-28|Pasadena, CA|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|UCLA|USC|QB #14 Ty Dieffenbach|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Pasadena, CA|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Penn State|Maryland|DE #10 Caleb Bacon|Out|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Penn State|Maryland|RB #21 Carson Hansen|Game Time Decision|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Penn State|Maryland|RB #26 Cam Wallace|Out|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Penn State|Maryland|DT #39 Ty Blanding|Game Time Decision|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Penn State|Maryland|OL #51 Brock Riker|Out|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Penn State|Maryland|OL #70 Trevor Buhr|Game Time Decision|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Penn State|Maryland|TE #87 Andrew Rappleyea|Game Time Decision|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Penn State|Maryland|P #96 Lucas Tenbrock|Out|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Maryland|Penn State|LB #1 Daniel Wingate|Available|Probable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Maryland|Penn State|DB #2 Lavain Scruggs|Available|Probable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Maryland|Penn State|QB #6 Cardell Williams|Game Time Decision|Questionable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Maryland|Penn State|DB #6 Jordan Scruggs|Available|Probable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Maryland|Penn State|WR #13 Chris Durr Jr.|Out|Doubtful|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Maryland|Penn State|RB #26 Terrez Worthy|Available|Probable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Maryland|Penn State|LB #40 Nahsir Taylor|Available|Probable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|12:30:00|Maryland|Penn State|OL #77 Amory Hills|Available|Probable|NonExempt|change|2026-11-28|College Park, MD|14:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Michigan State|Rutgers|QB #2 Cam Fancher|Available|Questionable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Michigan State|Rutgers|WR #3 Rodney Bullard Jr.|Available|Questionable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Michigan State|Rutgers|S #7 Michael Richard|Available|Questionable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Michigan State|Rutgers|DL #55 Ben Roberts|Available|Questionable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Michigan State|Rutgers|TE #82 Brennan Parachek|Available|Questionable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Michigan State|Rutgers|DL #96 Eli Coenen|Available|Questionable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Rutgers|Michigan State|WR #0 Dyzier Carter|Available|Probable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Rutgers|Michigan State|RB #3 Antwan Raymond|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Rutgers|Michigan State|QB #10 AJ Surace|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Rutgers|Michigan State|QB #12 Dylan Lonergan|Available|Probable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Rutgers|Michigan State|DB #27 Sage Clawges|Available|Probable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:15:00|Rutgers|Michigan State|LB #38 Joey Kopec|Available|Probable|NonExempt|change|2026-11-28|Piscataway, NJ|15:15:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:00:00|Indiana|Purdue|RB #28 Khobie Martin|Out|Questionable|NonExempt|change|2026-11-28|Bloomington, IN|18:00:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:00:00|Indiana|Purdue|OL #70 Austin Leibfried|Available|Probable|NonExempt|change|2026-11-28|Bloomington, IN|18:00:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:00:00|Indiana|Purdue|OL #72 Adedamola Ajani|Available|Probable|NonExempt|change|2026-11-28|Bloomington, IN|18:00:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Washington|Oregon|WR #2 Dezmen Roebuck|Available|Probable|NonExempt|change|2026-11-28|Eugene, OR|18:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Washington|Oregon|WR #8 Chris Lawson|Available|Probable|NonExempt|change|2026-11-28|Eugene, OR|18:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Washington|Oregon|EDG #12 Logan George|Available|Probable|NonExempt|change|2026-11-28|Eugene, OR|18:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Washington|Oregon|DL #33 Darin Conley|Available|Probable|NonExempt|change|2026-11-28|Eugene, OR|18:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Washington|Oregon|OL #72 John Mills|Available|Probable|NonExempt|change|2026-11-28|Eugene, OR|18:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Oregon|Washington|RB #0 Jordon Davison|Game Time Decision|Probable|NonExempt|change|2026-11-28|Eugene, OR|18:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|16:30:00|Oregon|Washington|RB #6 Dierre Hill Jr.|Out|Doubtful|NonExempt|change|2026-11-28|Eugene, OR|18:30:00|B10|CT
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:30:00|Duke|Wake Forest|CB #1 Kyon Loud|Out|Doubtful|NonExempt|change|2026-11-28|Winston-Salem, NC|15:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:30:00|Wake Forest|Duke|DL #11 Langston Hardy|Available|Probable|NonExempt|change|2026-11-28|Winston-Salem, NC|15:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:30:00|Wake Forest|Duke|OL #74 John Ohnegian|Available|Probable|NonExempt|change|2026-11-28|Winston-Salem, NC|15:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:30:00|Wake Forest|Duke|DL #95 Brandon Smiley|Available|Probable|NonExempt|change|2026-11-28|Winston-Salem, NC|15:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:30:00|SMU|Stanford|LB #29 Brandon Miyazono|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Stanford, CA|15:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:30:00|SMU|Stanford|OL #63 Addison Nichols|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Stanford, CA|15:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:30:00|Stanford|SMU|OL #55 Simione Pale|Out|Doubtful|NonExempt|change|2026-11-28|Stanford, CA|15:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|13:30:00|Stanford|SMU|OL #65 Jay Miller|Available|Questionable|NonExempt|change|2026-11-28|Stanford, CA|15:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|Pittsburgh|California|DB #6 Raion Strader|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|Pittsburgh|California|TE #17 Elijah Lagg|Game Time Decision|Probable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|WR #4 Jordan King|Out|Available|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|DB #7 Daniel Harris|Out|Questionable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|WR #9 Ian Strong|Available|Probable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|ILB #9 AJ Tuitele|Game Time Decision|Probable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|DB #14 Aiden Manutai|Out|Doubtful|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|WR #19 Trevor Rogers|Available|Probable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|RB #20 Ashten Emory|Available|Probable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|DB #20 Cam Sidney|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|TE #22 Taimane Purcell|Game Time Decision|Doubtful|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|DB #23 Isaiah Crosby|Out|Doubtful|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|DB #25 Khamani Hudson|Out|Questionable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|DL #51 Jayden Williams|Available|Probable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|17:30:00|California|Pittsburgh|DL #99 Ashun Shepphard|Out|Doubtful|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|CB #0 Isaiah Reed|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|RB #0 Jordan Washington|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #1 DD Snyder|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #1 Joseph Griffin Jr.|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #2 T.Y. Harding|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #2 Joshua Nobles|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #3 Kendall Bournes|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #3 Elijah Pedro|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|RB #4 Da'Marion Alberic|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|CB #4 Chris Stanley|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LB #5 Tyler Martin|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|QB #5 William "Pop" Watson III|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LB #6 Joshua Iseah|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|RB #6 Justin Williams-Thomas|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|CB #7 TJ Magee|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|QB #7 Will Perry|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #8 Kezion Dia-Johnson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|STR #8 Michael Robinson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #9 Devin Matthews|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #9 Justin Krueger|Questionable||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #10 Aubrey Melvin|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|QB #10 Ty McCutcheon|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|TE #11 Max Dowling|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #11 Jerry Washington|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #12 David Moore Jr.|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|CB #12 Corey Warner|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|CB #13 Raheim Sexil|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|QB #13 Aedan McCarthy|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #14 Jose Touron|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|RB #14 Curtis Kimmons IV|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #15 Tavian Dashiell|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LB #15 Khari Bendolph|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LB #16 Kendric Council|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|QB #16 Logan Inagawa|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #17 Dallas Elliott|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #17 Zachary Betts|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LB #18 Dinos Drossos|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|TE #18 Matt Ogunniyi|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #19 David Chiavegato|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #19 Jabari Lewis|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #20 Keith Sarkodieh|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|CB #21 Terron Johnson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #21 Kai Owens|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|RB #22 TK Davis|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #22 Jahmad Harmon|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|CB #23 JC Clark|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|RB #23 Elijah Faulkner|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #24 Ted Mondesir|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #25 Anochie Azuakolam Jr.|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #26 CJ Amobi|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #27 Michael Pangaro|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|CB #28 Ahkir Morgan|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #29 Kareem Pruitt|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|RB #33 Justin Lewis|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|K #33 Seamus McIntyre|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #34 Payton Andrade|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #35 Magnus Von Saldern|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LB #36 David Timson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|S #38 Zeraun Daniel|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LB #40 Moritz Strempel|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #42 Andrew DePaepe|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|P #43 Edward Phillipson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LB #44 Timmy Hinspeter|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|P #46 Michael Streeter|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #50 Gavin Wilson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LS #51 Grant Mills|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #55 Ben Noome|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #55 Zakar Morris|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|LS #56 James Horton|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #57 Garrett Cooper|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #58 Donovan Murphy|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #59 Nick Dalessandro|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #63 Aidan Canty-Whitt|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #64 Peyton Miller|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #65 Samu Suominen|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #66 Greg Knox III|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #67 Will McNamara|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #69 Brock Taylor|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #73 Zachary Franks|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #74 Jake McGrath|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #75 Tanner Burlingame|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #76 Riley Bloch|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #77 Jaxon King|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #78 Greg Klingensmith|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|OL #79 Aitor Urionabarrenechea|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #80 Isaiah Simmons|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|TE #83 Reece Adkins|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|WR #85 Drew Alsup|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|TE #86 Jax Markovich|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|TE #87 Owen Anderson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|TE #88 John Condakes|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #88 Samuel Mulbah|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|TE #89 Matthew Tybor|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #90 Tim Passmore Jr.|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #92 Romando Johnson|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #94 Colin Reynolds|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #95 Hollis Dirstine|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #97 Robert Ekins|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #98 William DePaepe|Questionable||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|K #99 Derek Morris|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Massachusetts|Bowling Green|DL #99 Kamarion Thomas|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|S #0 Kal-El Pascal|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #0 Jeremiah Scoby|Questionable||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|RB #1 Austyn Dendy|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|CB #2 JoJo Johnson|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|RB #2 Nakai Amachree|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #3 Dorian Pringle|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #3 Trey Johnson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|RB #4 Ke'Marion Baldwin|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #4 Kade Kostus|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DE #5 Eriq George|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #5 Brennan Ridley|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #6 Isaiah Dawson|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #6 Sanders Ellis|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DB #7 Mike Wright III|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #8 Eli Jacon-Duffy|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|S #9 Preston EstoEsta|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #9 Nick Sowell|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #10 Andrew Hines III|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|QB #10 Hunter Najm|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #11 Austin Clay|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DB #11 Armhan Hale|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|K #12 Travis Kenner|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|QB #12 Jarin Mock|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DB #13 Chris Newell Jr.|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|QB #13 Caleb Moyer|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #14 Pauly Sadler|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DB #14 JayT Jackson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|S #15 D'kyah Banks|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|QB #15 Dylan Dreasky|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|QB #16 Austin Novosad|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DE #17 Jaimion Olverson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|QB #17 Jay Kastantin|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #18 Winn Sharp|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|CB #18 Nick Sawyer|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|S #19 Jahai Johnson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #19 Joseph Saffold|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|RB #20 Marceles Carey|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #20 Darian Hawkins|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DB #21 Cedarius Christian|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|RB #21 Carson Lovett|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DB #22 Julian Holt|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DE #23 Myles Bradley|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #23 Dom Woods|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|S #24 DeVenchi Arnold II|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #25 Cade Brooks|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|CB #26 Josira Andrews|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|K #27 Treyton McKee|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #28 Samuel Dossous|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|P #30 Ryan Kingston|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #30 Caden Carter|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|CB #32 Rico Garcia|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|RB #33 Tristin Blackmon|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #35 Cashmire Lewis|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #36 Jabari Mitchell|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|CB #37 Garrison Blair|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #39 Henry Reifschneider|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|K #40 Ethan Warner|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DB #41 Drey Braxton|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DT #43 MJ Dillard|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|FB #44 Leo Kemp|Questionable||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #44 AJ Odom|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #45 Kingston Seals|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #47 Kentrell White|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DE #48 Quentin Lewis|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OT #50 Vincent Giordano|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LB #50 Jonathan Goins|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #52 Elijah Durham-Smith|Questionable||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LS #52 Quinn Forsythe|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OG #53 Masyn Zahursky|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|C #54 Brody Bolyn|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DT #54 Dior Garner|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #55 Timothy Taylor Jr.|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|LS #56 Quillan Jimenez|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #56 John Baker IV|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DT #57 Dayln White|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OT #58 Ethan Kraatz|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #58 Kore Thomas|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OL #59 John Kolarchick|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OL #61 Pete Pendergest|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OL #65 Gabe Funk|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OT #66 Zane Panchula|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OT #70 Alex Harris|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OL #71 Travis Robertson|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OG #73 Caden Campbell|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OL #75 Maddux Murphy|Out||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OL #76 Theo Andall|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OG #77 James Thomas Jr.|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|OG #78 Alexis Sanchez|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #80 Ocean Brabbs|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #82 Maddox Hunstad|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #83 Pierce St Geme|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #84 Trent Taylor|Out||Out|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #85 Reece Little|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #86 Derron Gray Jr.|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|WR #87 Reddik Pillarelli|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #88 Carsen Melvin|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #88 Selah Brown|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|TE #89 Blane Cleaver|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #90 Bryce Brewster|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|P #91 Alex Jenkins|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #93 Trent Merrell|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|K #95 Carlos Guerra|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DT #95 Jonathan Hendrix|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DL #96 Cameron Simmons|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|K #97 Drew Rosick|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
+2026-11-28T23:52:32Z|2026-11-28|Game Day|14:30:00|Bowling Green|Massachusetts|DT #99 Brendon Rice|Available||NonExempt|new|2026-11-28|Bowling Green, OH|15:30:00|MAC|ET
