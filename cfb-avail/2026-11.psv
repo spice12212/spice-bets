@@ -7509,3 +7509,274 @@ stamp|publishDate|reportType|postedTime|team|opp|player|status|prevStatus|exempt
 2026-11-28T10:27:35Z|2026-11-27|Update 2|23:00:00|California|Pittsburgh|TE #22 Taimane Purcell|Doubtful|Questionable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
 2026-11-28T10:27:35Z|2026-11-27|Update 2|23:00:00|California|Pittsburgh|DB #23 Isaiah Crosby|Doubtful|Questionable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
 2026-11-28T10:27:35Z|2026-11-27|Update 2|23:00:00|California|Pittsburgh|DL #99 Ashun Shepphard|Doubtful|Questionable|NonExempt|change|2026-11-28|Berkeley, CA|19:30:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:30:00|UCF|Colorado|LB #38 Jayden Jennings|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Boulder, CO|13:00:00|B12|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:30:00|UCF|Colorado|OL #73 Henry Tabansi|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Boulder, CO|13:00:00|B12|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:30:00|Colorado|UCF|LB #17 Liona Lefau|Available|Probable|NonExempt|change|2026-11-28|Boulder, CO|13:00:00|B12|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:30:00|Kansas State|Iowa State|QB #10 Dillon Duff|Out|Doubtful|NonExempt|change|2026-11-28|Ames, IA|13:00:00|B12|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:30:00|Kansas State|Iowa State|CB #25 Zashon Rich|Out|Doubtful|NonExempt|change|2026-11-28|Ames, IA|13:00:00|B12|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:30:00|Kansas State|Iowa State|CB #47 Ben Osueke|Out|Doubtful|NonExempt|change|2026-11-28|Ames, IA|13:00:00|B12|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:30:00|Kansas State|Iowa State|DT #75 Holden Bass|Out|Doubtful|NonExempt|change|2026-11-28|Ames, IA|13:00:00|B12|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:15:00|LSU|Arkansas|WR #4 Jackson Harris|Available|Probable|NonExempt|change|2026-11-28|Fayetteville, AR|11:45:00|SEC|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:15:00|LSU|Arkansas|CB #23 Aidan Anding|Available|Probable|NonExempt|change|2026-11-28|Fayetteville, AR|11:45:00|SEC|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:15:00|LSU|Arkansas|S #28 Jhase Thomas|Available|Probable|NonExempt|change|2026-11-28|Fayetteville, AR|11:45:00|SEC|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:15:00|Arkansas|LSU|LB #8 Phoenix Jackson|Available|Questionable|NonExempt|change|2026-11-28|Fayetteville, AR|11:45:00|SEC|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:15:00|Arkansas|LSU|DB #34 Brylan Green|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Fayetteville, AR|11:45:00|SEC|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:15:00|Arkansas|LSU|OL #75 Kavion Broussard|Available|Probable|NonExempt|change|2026-11-28|Fayetteville, AR|11:45:00|SEC|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|S #1 Rod Moore|Available|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|WR #3 Andrew Marsh|Available|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|LB #12 Nathaniel Owusu-Boateng|Out|Doubtful|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|QB #19 Bryce Underwood|Available|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|WR #20 Jaylen Pile|Out|Doubtful|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|RB #23 Jordan Marshall|Available|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|TE #42 Jalen Hoffman|Available|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|OL #70 Brady Norton|Available|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|OL #77 Blake Frazier|Available|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|DE #90 John Henry Daley|Available|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Michigan|Ohio State|DE #94 Nate Marshall|Out|Available|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Ohio State|Michigan|CB #7 Jermaine Mathews Jr.|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Ohio State|Michigan|S #11 Terry Moore|Out|Doubtful|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Ohio State|Michigan|CB #25 Jay Timmons|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:00:00|Ohio State|Michigan|OL #70 Phillip Daniels|Out|Doubtful|NonExempt|change|2026-11-28|Columbus, OH|11:00:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:30:00|Illinois|Northwestern|LB #45 Robert Edmonson|Available|Probable|NonExempt|change|2026-11-28|Evanston, IL|11:30:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:30:00|Illinois|Northwestern|OL #59 Jake Renfro|Game Time Decision|Probable|NonExempt|change|2026-11-28|Evanston, IL|11:30:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:30:00|Northwestern|Illinois|DB #6 Robert Fitzgerald|Out|Doubtful|NonExempt|change|2026-11-28|Evanston, IL|11:30:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|9:30:00|Northwestern|Illinois|DB #13 Josh Fussell|Out|Doubtful|NonExempt|change|2026-11-28|Evanston, IL|11:30:00|B10|CT
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|Boston College|Miami|K #25 Andy Quinn|Available|Questionable|NonExempt|change|2026-11-28|Miami Gardens, FL|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|Miami|Boston College|WR #1 Malachi Toney|Game Time Decision|Doubtful|NonExempt|change|2026-11-28|Miami Gardens, FL|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|Miami|Boston College|DB #7 Zechariah Poyser|Game Time Decision|Probable|NonExempt|change|2026-11-28|Miami Gardens, FL|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|Miami|Boston College|TE #9 Elija Lofton|Game Time Decision|Probable|NonExempt|change|2026-11-28|Miami Gardens, FL|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|Miami|Boston College|DB #16 Ja'Boree Antoine|Game Time Decision|Probable|NonExempt|change|2026-11-28|Miami Gardens, FL|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|Miami|Boston College|OL #66 Max Buchanan|Game Time Decision|Probable|NonExempt|change|2026-11-28|Miami Gardens, FL|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|Miami|Boston College|OL #79 Jackson Cantwell|Out|Doubtful|NonExempt|change|2026-11-28|Miami Gardens, FL|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|North Carolina|NC State|DB #1 Greg Smith|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Chapel Hill, NC|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|North Carolina|NC State|QB #9 Billy Edwards Jr.|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Chapel Hill, NC|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|North Carolina|NC State|TE #45 Jelani Thurman|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Chapel Hill, NC|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|North Carolina|NC State|OL #66 Jordan Hall|Game Time Decision|Questionable|NonExempt|change|2026-11-28|Chapel Hill, NC|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|10:00:00|North Carolina|NC State|TE #87 Carson Sneed|Available|Probable|NonExempt|change|2026-11-28|Chapel Hill, NC|12:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|13:00:00|Virginia Tech|Virginia|RB #27 Marcellous Hawkins|Out|Questionable|NonExempt|change|2026-11-28|Blacksburg, VA|15:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|13:00:00|Virginia Tech|Virginia|OL #66 Montavious Cunningham|Out|Doubtful|NonExempt|change|2026-11-28|Blacksburg, VA|15:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|13:00:00|Virginia Tech|Virginia|OL #72 Justin Terry|Out|Questionable|NonExempt|change|2026-11-28|Blacksburg, VA|15:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|13:00:00|Virginia Tech|Virginia|WR #83 Luke Stuewe|Out|Doubtful|NonExempt|change|2026-11-28|Blacksburg, VA|15:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|13:00:00|Virginia Tech|Virginia|DL #99 Emmett Laws|Out|Doubtful|NonExempt|change|2026-11-28|Blacksburg, VA|15:00:00|ACC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #0 D.J. Bennett|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #0 Kendall Jones|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #1 JJ Douglas|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|RB #2 Brock Townsend|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #3 Nasir Williams|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #4 Jaion Jackson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #5 Korver Demma|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|QB #5 Jadyn Glasser|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #6 Collin Payne|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #6 Hunter Zirkle|Out||Out|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #7 Ed Conoran|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|QB #7 Angel Flores|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #8 Victor Earl|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|FB #8 Rusty VanWetzinga IV|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #9 Justin Ruffin, Jr.|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #10 Jeremiah Alston|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|QB #10 Marcus Beamon|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #11 Xavier White|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|QB #11 Ryland Watters|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #12 Camden Kruisenga|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #12 Donavan Philord|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|QB #14 Daniel Gomez|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #14 Justin Taylor|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|P #15 Zac Chapeau|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #15 Tommy McIntosh|Out||Out|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #16 Josiah Booker|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #16 Shawn Foster II|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #17 Braylen Naves|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #17 Coen Ali|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|P #18 Declan Duley|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #19 Darrell Bryant, Jr.|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #20 Langston Lewis|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #20 JaJuan Jones|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #21 Jamari Allen|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #22 Nolan Anderson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|RB #22 Trav Moore|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #23 Kyle Krebs|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|RB #24 Vaughn Blue|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #24 Ty Williams|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #25 Trey Liebhardt|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #26 Matthew McKenzie|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #27 Tysen Campbell|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #28 Laaren Cornwall|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #30 Antonio Cherry, Jr.|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|RB #31 Jayden Clerveaux|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #32 James Reinbold|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #33 Elijah Reynolds|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #34 Drew Esper|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #35 Mayson Hitchens|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #36 Jeremiah McKenzie|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #37 Colton Benaitis|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|K #38 Caden VanHuis|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #38 EShawn Sutton|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #39 Max Macklem|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #40 Brett McCalla|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|RB #40 Kobe Hendricks|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #41 Keyton Jones|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|TE #42 Landon Swanson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DB #43 Kameran Hayward|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|RB #43 Nick Woodford|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|TE #44 Lucas Hoffmeyer|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|RB #45 Jordan Stapleton|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|TE #46 Zack Wagner|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|RB #47 Jayel Harris|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|K #47 Braxton Doak|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #48 Nathan VanTimmeren|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LB #49 Joshua Atiemo|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #50 Donovan Brown|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LS #51 Zach Curtis|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #52 Dominique Maiava|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #53 Collin Stare|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #54 Triston Pierre|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #55 Losini Maka|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #56 Nic DiSanto|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|LS #57 Connor Ridderhoff|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #58 John Williams|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #59 Brady Ploucha|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #60 John Iannuzzi|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #61 Zander Barth|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #63 Wyatt Graffin|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #64 Rory Callahan|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #66 Matthew Nehf|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #67 Charlie Mandabach|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #68 Landon Harper|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #69 Jacob Booth|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #70 Jacob Russell|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #72 Trevor Swan|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #73 Dasan Smith|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #76 Martin Koivisto|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #77 Jack Nolan|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #78 Talon Smith|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|OL #79 Isaac Hutchinson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #80 Avin Robinson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #81 Tayte Vanderleest|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #82 Logan Borodychuk|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #83 Da'Shon Febres|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|WR #84 Dontae Robinson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|TE #85 Myles Peters|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|TE #87 Gavin Spillers|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|TE #88 Jaden Allen|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #91 Aaron Weiner|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #92 Jaxon Cherry|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #93 Evan Walker|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #95 Joey VanWetzinga|Out||Out|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #96 Quavion Bird|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #97 Max Van Fleet|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Central Michigan|Ball State|DL #99 Matthew Plumb|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #0 Derek "DJ" Fields|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|RB #0 Elijah Jackson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #1 Donovan Hamilton|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #1 Sterling "Stu" Smith|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #2 Tobi Adewoyin|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|RB #2 Jalen Bonds|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #2 Quentavius Scandrett|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DE #3 George Okorie|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|RB #3 Johnny Thompson Jr.|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|RB #4 TJ Horton|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #4 Will Yates|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #5 Chris Jackson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #5 Jabari Smith Jr.|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #6 Cincear Lewis|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|QB #6 Keldric Luster|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DE #7 Ben Marsh|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #7 CJ Nelson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #8 Avery Stuart|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #8 Corey Thompson Jr.|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|QB #9 Tyler Mizzell|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OLB #9 Justin Thomas|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #10 Jamarion McDougle|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DE #10 Austin Stief|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OLB #11 Layton Starks|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #11 Isaiah Thacker|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #12 Deondre Shepherd|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #13 Kamron Chamble|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|QB #13 Khalel Wright|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #14 Elisha Durham|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #14 Anthony Pinnace|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #15 Tayshon Bardo|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #15 Jovan Clark|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|QB #16 Mason Atkins|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #16 Kaleb Stewart|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #17 Kamari Williams|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #17 DJ Young|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|QB #18 Bodie Derrer|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #18 Cedric Franklin II|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #19 Zyon Hill|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|P #19 Lachlan Mathieson|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #20 Cole Earlewine|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #21 Gabe Aramboles|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|RB #21 Anthony McMullen Jr.|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #23 Jordan Suggs|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #24 Dianté Griffin|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #24 Tate Hoover|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|RB #25 Char'rese Breveard|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #25 Mikeah Webster|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #26 Lucas Szymborski|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #27 Gavin Forsha|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #28 Stone Perkins|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #29 Micah Lillard|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #30 Donovan Lanier|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OLB #31 Jared Badie|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|P #32 Cole Stumbaugh|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DE #33 Jamar Birden|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LS #34 Coby Tripp|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #35 Drew Bostic|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #36 Cole Mynett|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|K #37 Hudson Fiene|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #38 Jayden Bernavil|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|K #38 Brody Boehm|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DE #39 Maverick Gracio|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #40 Gannon Knowles|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #41 Zach Becker|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #42 AJ Seymour|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #44 Lucas Andresen|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LS #45 Caden Britton|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DB #45 Sebastian Moore|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OLB #48 Sam Feeney|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|LB #50 Carsen Burckhardt|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #51 CJ Sanchez|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #52 Michael Thacker|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #54 Evan Downer|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #54 Spencer Vaka|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #55 Dominic Infelise|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #55 Michael Varon|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #56 Ameir Glenn|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #56 Jacob Jeudy|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #57 Nolan Cicero|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #57 Reese Hill|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #58 Keilan Smith|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #60 Blake Scriber|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #61 Luke Dalton|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #62 Sam Spicer|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #63 Maxwell Wentz|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #65 Ryan Eldridge|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #66 Chris Hood|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #67 Jackson Ruess|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #68 Grant Haworth|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #70 Tristan Cook|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #71 Brady Barrowman|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #72 Brady Weber|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #73 Cole Mosier|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #74 Khristian Zachary|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #75 Zach Bandy|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #76 CJ Zeltwanger|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #77 Misael Sandoval|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #78 Kaden Mayle|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|OL #79 Zion Haney|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #80 Derion Talbert|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #81 Leo Collins|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #82 TJ Byard|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #83 Eli Hohlt|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|WR #85 Ace Cooper|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #86 Mason Riggins|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #87 Cole Coonrod|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #88 Alex Scherle|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|TE #89 Sean Ward|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #90 Lincoln Mason|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #93 Mason Holbrook|Out||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #94 Ka'Shawn Thomas|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #96 Joshua Coleman|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #97 Myles Hancock|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
+2026-11-28T18:21:42Z|2026-11-28|Game Day|11:00:00|Ball State|Central Michigan|DT #99 Kendrick Gilbert|Available||NonExempt|new|2026-11-28|Muncie, IN|12:00:00|MAC|ET
