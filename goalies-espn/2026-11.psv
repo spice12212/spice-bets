@@ -213,3 +213,6 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-11-29T05:54:00Z|20261201|401892837|Stars @ Kraken|DAL|SEA|Jake Oettinger|4196914|Expected|Joey Daccord|3942073|Expected|SCHEDULED
 2026-11-29T05:54:00Z|20261201|401892838|Wild @ Ducks|MIN|ANA|Jesper Wallstedt|4874737|Expected|Lukas Dostal|4588165|Expected|SCHEDULED
 2026-11-29T05:54:00Z|20261201|401892839|Golden Knights @ Kings|VGK|LA|Carter Hart|4064582|Expected|Darcy Kuemper|2610321|Expected|SCHEDULED
+2026-11-29T22:09:58Z|20261129|401892823|Wild @ Blackhawks|MIN|CHI|Filip Gustavsson|4272674|Confirmed|Spencer Knight|4565234|Confirmed|FINAL
+2026-11-29T22:09:58Z|20261129|401892824|Canucks @ Bruins|VAN|BOS|Leevi Merilainen|4894703|Confirmed|Michael DiPietro|4392765|Confirmed|IN_PROGRESS
+2026-11-29T22:09:58Z|20261130|401892830|Canadiens @ Utah|MTL|UTA|Jacob Fowler|5188437|Confirmed|Karel Vejmelka|3942065|Expected|SCHEDULED
