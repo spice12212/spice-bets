@@ -217,3 +217,6 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-11-29T22:09:58Z|20261129|401892824|Canucks @ Bruins|VAN|BOS|Leevi Merilainen|4894703|Confirmed|Michael DiPietro|4392765|Confirmed|IN_PROGRESS
 2026-11-29T22:09:58Z|20261130|401892830|Canadiens @ Utah|MTL|UTA|Jacob Fowler|5188437|Confirmed|Karel Vejmelka|3942065|Expected|SCHEDULED
 2026-11-30T03:27:32Z|20261129|401892824|Canucks @ Bruins|VAN|BOS|Leevi Merilainen|4894703|Confirmed|Michael DiPietro|4392765|Confirmed|FINAL
+2026-11-30T14:13:10Z|20261202|401892840|Lightning @ Canadiens|TB|MTL|Andrei Vasilevskiy|2976847|Expected|Jakub Dobes|4697686|Expected|SCHEDULED
+2026-11-30T14:13:10Z|20261202|401892841|Penguins @ Blues|PIT|STL|Arturs Silovs|4576894|Expected|Joel Hofer|4587909|Expected|SCHEDULED
+2026-11-30T14:13:10Z|20261202|401892842|Jets @ Utah|WPG|UTA|Stuart Skinner|4268767|Expected|Karel Vejmelka|3942065|Expected|SCHEDULED
