@@ -1,0 +1,22 @@
+stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|homeStat|state
+2026-12-01T23:13:07Z|20261201|401892831|Flames @ Red Wings|CGY|DET|Devin Cooley|4319911|Confirmed|Daniil Tarasov|4587994|Confirmed|SCHEDULED
+2026-12-01T23:13:07Z|20261201|401892833|Panthers @ Islanders|FLA|NYI|Jacob Markstrom|5452|Confirmed|Ilya Sorokin|3151981|Confirmed|SCHEDULED
+2026-12-01T23:13:07Z|20261201|401892834|Canucks @ Capitals|VAN|WSH|Kevin Lankinen|4341584|Confirmed|Logan Thompson|4272888|Confirmed|SCHEDULED
+2026-12-01T23:13:07Z|20261201|401892832|Sharks @ Devils|SJ|NJ|Yaroslav Askarov|4697394|Confirmed|Connor Hellebuyck|3020225|Confirmed|SCHEDULED
+2026-12-01T23:13:07Z|20261201|401892835|Avalanche @ Bruins|COL|BOS|Mackenzie Blackwood|3904177|Confirmed|Jeremy Swayman|4712036|Confirmed|SCHEDULED
+2026-12-01T23:13:07Z|20261201|401892836|Sabres @ Oilers|BUF|EDM|Colten Ellis|4736758|Confirmed|Devon Levi|4894487|Confirmed|SCHEDULED
+2026-12-01T23:13:07Z|20261201|401892837|Stars @ Kraken|DAL|SEA|Jake Oettinger|4196914|Confirmed|Joey Daccord|3942073|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261201|401892838|Wild @ Ducks|MIN|ANA|Jesper Wallstedt|4874737|Confirmed|Laurent Brossoit|3026526|Confirmed|SCHEDULED
+2026-12-01T23:13:07Z|20261201|401892839|Golden Knights @ Kings|VGK|LA|Carter Hart|4064582|Confirmed|Darcy Kuemper|2610321|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892843|Panthers @ Maple Leafs|FLA|TOR|Jacob Markstrom|5452|Expected|Sergei Bobrovsky|5571|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892844|Devils @ Senators|NJ|OTT|Connor Hellebuyck|3020225|Expected|Linus Ullmark|3069285|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892845|Avalanche @ Red Wings|COL|DET|Mackenzie Blackwood|3904177|Expected|Daniil Tarasov|4587994|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892846|Sharks @ Rangers|SJ|NYR|Yaroslav Askarov|4697394|Expected|Dylan Garand|4697705|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892848|Blue Jackets @ Hurricanes|CBJ|CAR|Cam Talbot|5734|Expected|Pyotr Kochetkov|4565259|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892847|Islanders @ Flyers|NYI|PHI|Ilya Sorokin|3151981|Expected|Dan Vladar|3942459|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892849|Blackhawks @ Predators|CHI|NSH|Spencer Knight|4565234|Expected|Juuse Saros|3042109|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892850|Sabres @ Flames|BUF|CGY|Ukko-Pekka Luukkonen|4233889|Expected|Dustin Wolf|4587952|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892851|Capitals @ Oilers|WSH|EDM|Logan Thompson|4272888|Expected|Devon Levi|4894487|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892852|Stars @ Kraken|DAL|SEA|Jake Oettinger|4196914|Expected|Joey Daccord|3942073|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892853|Utah @ Golden Knights|UTA|VGK|Sebastian Cossa|4874732|Expected|Carter Hart|4064582|Expected|SCHEDULED
+2026-12-01T23:13:07Z|20261203|401892854|Wild @ Kings|MIN|LA|Jesper Wallstedt|4874737|Expected|Darcy Kuemper|2610321|Expected|SCHEDULED
