@@ -220,3 +220,11 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-11-30T14:13:10Z|20261202|401892840|Lightning @ Canadiens|TB|MTL|Andrei Vasilevskiy|2976847|Expected|Jakub Dobes|4697686|Expected|SCHEDULED
 2026-11-30T14:13:10Z|20261202|401892841|Penguins @ Blues|PIT|STL|Arturs Silovs|4576894|Expected|Joel Hofer|4587909|Expected|SCHEDULED
 2026-11-30T14:13:10Z|20261202|401892842|Jets @ Utah|WPG|UTA|Stuart Skinner|4268767|Expected|Karel Vejmelka|3942065|Expected|SCHEDULED
+2026-12-01T04:42:34Z|20261130|401892825|Senators @ Predators|OTT|NSH|Linus Ullmark|3069285|Confirmed|Juuse Saros|3042109|Confirmed|FINAL
+2026-12-01T04:42:34Z|20261130|401892826|Hurricanes @ Rangers|CAR|NYR|Brandon Bussi|4996097|Confirmed|Joonas Korpisalo|3069266|Confirmed|FINAL
+2026-12-01T04:42:34Z|20261130|401892827|Blue Jackets @ Penguins|CBJ|PIT|Cam Talbot|5734|Confirmed|Sergei Murashov|5188366|Confirmed|FINAL
+2026-12-01T04:42:34Z|20261130|401892828|Flyers @ Maple Leafs|PHI|TOR|Dan Vladar|3942459|Confirmed|Anthony Stolarz|3067313|Confirmed|FINAL
+2026-12-01T04:42:34Z|20261130|401892829|Blackhawks @ Jets|CHI|WPG|Drew Commesso|4697450|Confirmed|Stuart Skinner|4268767|Confirmed|FINAL
+2026-12-01T04:42:34Z|20261130|401892830|Canadiens @ Utah|MTL|UTA|Jacob Fowler|5188437|Confirmed|Karel Vejmelka|3942065|Confirmed|IN_PROGRESS
+2026-12-01T04:42:34Z|20261201|401892831|Flames @ Red Wings|CGY|DET|Dustin Wolf|4587952|Expected|Daniil Tarasov|4587994|Confirmed|SCHEDULED
+2026-12-01T04:42:34Z|20261201|401892836|Sabres @ Oilers|BUF|EDM|Alex Lyon|3654006|Expected|Devon Levi|4894487|Confirmed|SCHEDULED
