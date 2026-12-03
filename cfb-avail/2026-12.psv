@@ -10,3 +10,707 @@ stamp|publishDate|reportType|postedTime|team|opp|player|status|prevStatus|exempt
 2026-12-02T18:14:11Z|2026-12-01|Initial|21:00:00|Utah|Texas Tech|RB #1 Wayshawn Parker|Available|Game Time Decision|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
 2026-12-02T18:14:11Z|2026-12-01|Initial|21:00:00|Utah|Texas Tech|DT #51 Karson Kaufusi|Doubtful|Available|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
 2026-12-02T18:14:11Z|2026-12-01|Initial|21:00:00|Utah|Texas Tech|LS #65 Logan Castor|Questionable|Game Time Decision|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
+2026-12-03T19:30:43Z|2026-12-02|Update 1|21:00:00|Texas Tech|Utah|RB #0 Quinten Joyner|Probable|Questionable|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
+2026-12-03T19:30:43Z|2026-12-02|Update 1|21:00:00|Texas Tech|Utah|S #3 Peyton Morgan|Probable|Questionable|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
+2026-12-03T19:30:43Z|2026-12-02|Update 1|21:00:00|Texas Tech|Utah|LB #15 Austin Romaine|Available|Probable|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
+2026-12-03T19:30:43Z|2026-12-02|Update 1|21:00:00|Texas Tech|Utah|S #22 Marcus Ramon-Edwards|Probable|Questionable|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
+2026-12-03T19:30:43Z|2026-12-02|Update 1|21:00:00|Texas Tech|Utah|OL #52 Cash Cleveland|Available|Probable|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
+2026-12-03T19:30:43Z|2026-12-02|Update 1|21:00:00|Texas Tech|Utah|OL #61 Connor Carty|Available|Probable|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
+2026-12-03T19:30:43Z|2026-12-02|Update 1|21:00:00|Utah|Texas Tech|DT #51 Karson Kaufusi|Questionable|Doubtful|NonExempt|change|2026-12-04|Arlington , TX|19:00:00|B12|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|RB #0 Raleek Brown|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #0 John Meredith III|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #1 Colin Simmons|Questionable||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #1 Ryan Wingo|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|RB #2 Hollywood Smothers|Out||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #2 Derek Williams Jr.|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #3 Rasheem Biles|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #3 Emmett Mosley V|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #4 Jermaine Bishop Jr.|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #4 Jelani McDonald|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|RB #5 Derrek Cooper|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #5 Bo Mascoe|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|QB #6 Dia Bell|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #6 Kobe Black|Out||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #7 Kaliq Lockett|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #8 Cam Coleman|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #8 Kade Phillips|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|QB #9 Karle "KJ" Lacey Jr.|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #9 Jonah Williams|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #11 Samari Matthews|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|RB #11 Michael Terry III|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #13 Kohen Brown|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #13 Zelus Hicks|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #14 Brad Spence|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #14 Chris Stewart|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|TE #15 Michael Masunas|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #15 Justus Terry|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #16 Tyler Atkinson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|QB #16 Arch Manning|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #17 Xavier Filsaime|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #17 Daylan McCutcheon|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #18 Sterling Berkhalter|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #18 Kosi Okpala|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|QB #19 MJ Morris|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #19 Zina Umeozulu|Questionable||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #21 Hayward Howard Jr.|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|RB #21 Ryan Niblett|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #23 Jordon Johnson-Rubell|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #24 Warren Roberson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #25 Toray Davis|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|QB #25 Luke Dunham|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #27 Wardell Mack|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #28 Justin Cryer|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|RB #28 Jett Walker|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #29 Graceson Littleton|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #30 Rocky Cummings|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #31 Yaheim Riley|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|RB #31 James Simon|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #32 Brady Sarkisian|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|RB #33 Carson Berger|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #33 Myron Charles|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #35 Rett Andersen|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #35 McCoy Bruce|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #36 Nick Hudson|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #37 Jonathan Cunningham|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #39 Evan Enderlin|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #40 Lance Jackson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #41 Ziky Umeozulu|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DS #42 Trott O'Neal|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|P #43 Mac Chiumento|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #43 Eric Garza|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|K #44 Gianni Spetic|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #44 Markus Boswell|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|P #45 Mikey Bukauskas|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|LB #45 Darius Snow|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #46 Smith Orogbo|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|K #46 Spencer Barnett|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DS #47 Trey Dubuc|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|TE #48 Bryce Chambers|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DB #48 Jackson Duffey|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|K #49 Jake Collett|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #50 Laurence Seymore III|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #51 John Turntine III|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #52 James Johnson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #53 Isaiah Coleman|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #54 Cole Hutson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #55 Elijah Ali|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #56 Dylan Sikorski|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #58 Devin Coleman|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #62 Connor Robertson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #64 Robert Sweeney|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #68 Paris Patterson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #69 Brooks Kieschnick Jr.|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #70 Kaden Scherer|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #71 Melvin Siani|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #72 Nicolas Robertson|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #73 Brandon Baker|Questionable||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #74 Trevor Goosby|Out||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #75 Jaydon Chatman|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #76 Jackson Christian|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #77 Andre Cojoe|Questionable||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #78 Jordan Coleman|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|OL #79 Jonte Newman|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #80 Brinley Tita|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|TE #81 Nick Townsend|Out||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|TE #82 Ridge Barker|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|TE #83 Spencer Shannon|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|TE #85 Emaree Winston|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #86 Hudson Powell|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|TE #87 Will Randle|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|TE #88 Charlie Jilek|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #88 Maraad Watson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|WR #89 Ty Boatright|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #90 Josiah Sharma|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #92 Colton Vasek|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #93 Hero Kanu|Out||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #94 Jamarion Carlton|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #95 Ian Geffrard|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #96 Zion Williams|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|DL #97 Alex January|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Texas|Georgia|EDG #99 Richard Wesley|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OLB #0 Gabe Harris Jr.|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #0 Sacovie White-Helton|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #1 Ellis Robinson IV|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #1 Talyn Taylor|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #2 Thomas Blackshear|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #2 Zion Branch|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OLB #3 Quintavius Johnson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #3 Nate Frazier|Questionable||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #4 KJ Bolden|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #4 CJ Wiley|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #5 Chauncey Bowens|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #5 Raylen Wilson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #6 Isiah Canion|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #6 Justice Fitzpatrick|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #7 Lawson Luckie|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #7 Khalil Barnes|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #8 Demello Jones|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #8 Landon Roldan|Questionable||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #9 Ethan Barbour|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #9 Chris Cole|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #10 Elyiss Williams|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #10 Zayden Walker|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #11 Jeremy Bell|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OLB #11 Darren Ikinnagbon|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|QB #12 Ryan Puglisi|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #12 Ja'Marley Riddle|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #13 AJ Kruah|Out||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #13 Tyler J. Williams|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|QB #14 Gunner Stockton|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #14 Rasean Dinkins|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|QB #15 Ryan Montgomery|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OLB #15 Khamari Brooks|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|CB #16 Maurice Hayes|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #16 London Humphreys|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|QB #17 Colter Ginn|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OLB #17 Amaris Williams|Out||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|QB #18 Bryson Beaver|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #18 Caden Harris|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|QB #19 Hezekiah Millender|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #19 Justin Williams|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #20 Dwight Phillips, Jr.|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #20 Zech Fort|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #22 Todd Robinson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #22 Dante Dowdell|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #23 Jaden Reddell|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #23 Tyriq Green|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #24 Bo Walker|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #24 Braylon Conley|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #25 Jontae Gilbert|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|QB #25 Jake Bobo|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #26 Micah Bell|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #26 Gentry Williams|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #27 Jae Lamar|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #27 Blake Stewart|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #28 Walter Blanchard|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #28 Jordan Smith|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DE #29 Isaiah Gibson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #30 Terrell Foster|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #30 Nick Peal|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #31 Kyron Jones|Out||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|RB #31 Wade Penn|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DB #32 Jaylan Morgan|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #33 PJ Dean|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #35 Elijah Littlejohn|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|S #36 Daniel Okonkwo|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #36 Jackson St. Clair|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #37 Benjamin McElreath|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #38 Anthony Lonon Jr.|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #41 David Lalaian|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #41 Carter Luckie|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #42 Nick Abrams II|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #44 Jordan Hall|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #45 Terrence Penick Jr.|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|ILB #46 Eli Barrow|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #46 Danny Curran|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #47 Will Taylor|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OLB #48 Duncan Carpenter|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #50 Cortez Smith|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|LS #50 Colton Dermer|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|LS #51 Will Snellings|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #51 Malachi Toliver|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #52 Michael Uini|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #52 Valdin Sone|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #53 Zach Lewis|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #54 Waltclaire Flynn Jr.|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #55 London Seymour|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|C #55 Zykie Helton|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #56 Nasir Johnson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #60 Henry Peagler|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #63 Dontrell Glover|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #64 Jahzare Jackson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #65 Dennis Uzochukwu|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #66 Tyreek Jemison|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #67 Clinton Barlow|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #69 Graham Houston|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #70 Daniel Calhoun|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #71 Earnest Greene, III|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #72 Ekene Ogboko|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #73 Juan Gaston|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #74 Drew Bobo|Questionable||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #75 Mason Short|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #76 Marcus Harrison|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #78 Tate Nelms|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OL #79 TyQuez Richardson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #80 Kaiden Prothro|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DT #81 Josh Horton|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #81 Craig Dandridge|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #82 Colton Heinrich|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #83 Brody Tolbert|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #84 Dallas Dickerson|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|OLB #85 Chase Linton|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #85 Ryan Mosley|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|WR #86 Tre Shields|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #87 Lincoln Keyes|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|TE #88 Brayden Fogle|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #90 Elijah Griffin|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|P #90 Drew Miller|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DE #91 Justin Greene|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|K #91 Peyton Woodring|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #92 Preston Carey|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|P #93 Carter Horton|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|K #94 Henry Bates|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #95 Nnamdi Ogboko|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #96 JJ Hanne|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|P #97 Wade Register|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|K #98 Connor Ferguson|Exempt||Exempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|DL #99 Joseph Jonah-Ajonye|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:10:00|Georgia|Texas|K #99 Harran Zureikat|Available||NonExempt|new|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #0 Carson Williams|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #1 Amare Ferrell|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|RB #1 Turbo Richard|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #2 Byron Baldwin Jr.|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|QB #2 Grant Wilson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #3 Jaylen Bell|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #3 Kortez Rupert|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #4 Davion Chandler|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #4 A.J. Harris|Doubtful||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #5 Rolijah Hardy|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #6 Lebron Bond|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #6 Preston Zachman|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #7 Shazz Preston|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #7 Chiddi Obiazor|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #8 Tyler Morris|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #8 Josh Burnham|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #9 Seaonta Stewart Jr.|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #9 Lavar Keys|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #9 Stephen Daley|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #10 Ryland Gandy|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|QB #10 Josh Hoover|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #11 Nick Marsh|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|QB #12 Jacob Bell|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #12 Tobi Osunsanmi|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #13 Quan Sanks|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|QB #14 Maverick Geske|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #14 Kaiden Turner|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|K #15 Nico Radicic|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|QB #15 Tyler Cherry|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #16 Jamar Owens|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #17 Daniel Ndukwe|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #17 Jackson Wasserstrom|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|TE #18 Parker Elmore|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #18 Kellan Wyatt|Questionable||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #19 Zacharey Smith|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|P #19 Billy Gowers|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|RB #20 Sean Cuono|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #21 Jacob Savage|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #22 Jamari Sharpe|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|RB #22 Jayreon Campbell|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #23 Henry Ohlinger|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #24 Ja'Dyn Williams|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #25 D'Montae Tims|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #26 Cade Kaiser|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #26 Iosua Stephens|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #27 Kasmir Hicks|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|RB #28 Khobie Martin|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|RB #29 Lee Beebe Jr.|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #30 PJ Nelson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #31 Anthony Chung|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #33 Garrett Reese|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #34 Jeff Utzinger|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|K #35 Paddy McAteer|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #36 Clay Conner|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #37 Heath Kizer|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #38 Kaden McConnell|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|TE #39 Trevor Gibbs|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #40 Quentin Clark|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #41 Keishaun Calhoun|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #42 Kevontay Hugan|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|K #43 Bryce Taylor|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #44 Amari Kamara|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LS #45 Sam Lindsey|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DB #45 Lincoln Murff|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #46 Isaiah Jones|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LS #47 Jackson Tolle|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LS #49 Drew Clausen|Out||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #50 Jhrevious Hall|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|LB #52 Clayton Allen|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #55 Rodney White|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #56 Joe Brunner|Out||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #60 CJ Scifres|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #61 Baylor Wilkin|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #62 Drew Evans|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #64 Chance Johnson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #65 Carter Smith|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #66 Evan Parker|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #70 Austin Leibfried|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #71 Ben Novak|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #72 Adedamola Ajani|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #73 Luke Graham|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #74 Bray Lynch|Out||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #75 Sam Simpson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #76 Kenton Mondeau|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #77 Matt Marek|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|OL #78 Prescott Horvath|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #80 Charlie Becker|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #81 Jaidon Van Pelt|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #82 Myles Kendrick|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #83 Hunter Stroud|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|TE #84 Blake Thiry|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|TE #85 Andrew Barker|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|WR #86 Bruno Massel IV|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|TE #87 PJ MacFarlane|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|TE #88 Brock Schott|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|K #90 Josh Placzek|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #90 Joe Hjelle|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #91 Blake Smythe|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #92 Gabe Hill|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|K #93 Quinn Warren|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #93 Ronelle Johnson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #94 Kyler Garcia|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #95 Tyrique Tucker|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #97 Mario Landino|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #98 Cam McHaney|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|Indiana|UCLA|DL #99 Tyrone Burrus Jr.|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #0 Leland Smith|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #0 Donavyn Pellot|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #1 Aidan Mizell|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #1 Scooter Jackson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #2 Brian Rowe Jr.|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #2 Rodrick Pleasant|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|RB #3 Wayne Knight|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #3 Robert Stafford III|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #4 Semaj Morgan|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #4 Cole Martin|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #6 Tao Johnson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|RB #6 Anthony Woods|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #7 Mikey Matthews|Out||Out|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #7 Aaron Williams|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|QB #9 Nico Iamaleava|Out||Out|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #9 Jalen Woods|Doubtful||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #10 Sammy Omosigho|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|QB #10 Madden Iamaleava|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #11 Landon Ellis|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #11 Nico Davillier|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #12 Malik Hartford|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #12 Jace Brown|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|QB #14 Ty Dieffenbach|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #14 LaRue Zamorano III|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #15 Marcus Harris|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #15 Sahir West|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|K #15 Mateen Bhaghani|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|QB #17 Colton Gumino|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OLB #17 Lucien Holland|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #18 Osiris Gilbert|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|QB #18 DJ Bordeaux|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OLB #19 Ryan McCulloch|Out||Out|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|P #19 Lennox Miller|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|TE #19 Harry Lodge|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #20 Shane Rosenthal|Out||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OLB #20 Scott Taylor|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #21 Dante Lovett|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|RB #21 Jaivian Thomas|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|RB #22 Dylan Lee|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #22 Ty Lee|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #23 Jhase McMillan|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #23 Jackson Meehan|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #24 Jonah Smith|Out||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #24 Cole Cogshell|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #25 Kuron Jabari Jr.|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #25 Major Pride|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #25 Trent Hendrick|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #26 CJ Lavender|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #26 Markus Kier|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #27 Ta'Shawn James|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #28 Mason Rivera|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #29 Robert James III|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #30 Zeke Johnson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LS #30 Halakilangi Muagututi’a|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|K #31 Mateo Orosco|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #31 Chase Coleman|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #32 Derrick Barksdale|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|RB #32 Troy Leigber|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #33 Dallin Havea|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|RB #33 Karson Cox|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #35 Logan Hirou|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|P #35 Curtis Gerrand|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #37 Joshua Dixon|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OLB #39 Anthony Sacca|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #40 Mone Malafu|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OLB #41 Jewelous "JuJu" Walls|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #43 Brett Barry|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LS #44 Giancarlo Cereghino|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #44 Ashton Sanders|Out||Out|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|TE #44 Peter Bario|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DB #45 Jamier Johnson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|P #45 Chase Barry|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #49 Malaki Soliai-Tui|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LS #50 Salem Abdul-Wahab|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #51 Riley Robell|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #52 Carter Sweazie|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #53 Jacob Reis|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #54 Derek Osman|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #54 Ty Partlow|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #55 A.J. Fuimaono|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #55 Eugene Brooks|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #56 Drew Spinogatti|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|LB #57 Matt Muasau|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #58 Jaylan Jeffers|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #59 Gavin Blum|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #61 Lucas Hickey|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #62 Michael Price|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #63 Zaheer Young|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #64 Sam Yoon|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #65 Hall Schmidt|Out||Out|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #66 Jensen Somerville|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #67 Cam Jensen|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #68 Jordan Davis|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #69 Cooper Javorsky|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #70 Caleb Walker|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #71 Sean Na'a|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #72 K.D. Arnold|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #73 Quinn Buckey|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #74 Julian Armella|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #75 Nehemiah Johnson|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #76 Mack Indestad|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #77 JD Dean|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|OL #78 Michael McDonald|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #81 Kenneth Moore III|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|TE #82 Noah Fox-Flores|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #83 Russell Weir|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|TE #85 Brayden Loftin|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|WR #86 Jalen Saint Paul|Out||Out|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|TE #87 Dylan Sims|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|TE #88 Stevie Amar Jr.|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #88 Grant Buckey|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|TE #89 Josh Phifer|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #90 Amier Washington|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #92 Darold DeNgohe|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #94 Marcus Almada|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #95 Tyson Ford|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #96 James Moffat|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #97 Aiden Gobaira|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|19:00:00|UCLA|Indiana|DL #99 Maxwell Roy|Available||NonExempt|new|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|RB #1 KD Daniels|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #2 Deuce Blades II|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|QB #3 Gio Lopez|Probable||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #3 Bernard Causey|Exempt||Exempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|RB #4 Ty Clark III|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #4 Sascha Garcia|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #5 Davaughn Patterson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #5 Kam Shanks|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|QB #6 Steele Pizzella|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #6 Rushaun Tongue|Doubtful||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #7 Wondame Davis Jr.|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #7 Buom Jock|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #8 Carlos Hernandez|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #8 Braylon Johnson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #9 Camden Hardy|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #9 Chase Tyler|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #10 Jack Foley|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #10 Gabe Kirschke|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #11 Langston Hardy|Probable||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #11 Ny Carr|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|TE #12 Kamrean Johnson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #12 Tylan McNichols|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|QB #13 Billy Johnson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #13 Ashaad Williams|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #14 Tyler Walton|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #14 Antonio Meeks|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #15 Devin Cook|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|QB #15 Gannon Jones|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #17 Zamari Stevenson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|QB #17 Grant Lawless|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #18 D.J. Johnson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #18 Drayden Dickmann|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #20 Kerrington Lee|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #20 Elijah Otieno|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #21 Aiden Hall|Probable||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|RB #21 Kyndall McCaleb|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #22 Myles Turpin|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|RB #22 Deuce Lawrence|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #23 Zeek Jackson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #23 Vincent Firenze|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #24 Micah Bright|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|RB #24 Sawyer Seidl|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #25 Joshua Patterson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #25 Eli Potts|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #26 Freddie Gillens|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|RB #27 Ryan Henley|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #27 Travon West|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #28 Hugh O'Brien|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #28 AJ Marks|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #29 Jake Ryan|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|RB #29 Jamar Searcy|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #30 Jerron Blackwell|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #32 Joel Lowenberg|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #34 Micheal Ahoua|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #35 Koredell Bartley|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #36 Seth Carethers|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #37 Trey Warren III|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #38 Walker Bryson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #38 Somad Eaddy|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #39 Mahamadou Siby|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #40 Whittman Whaley|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #41 Kalil Townes|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #42 Isaac Nelson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #43 Frank Cusano|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #44 Monroe Partin|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|P #45 Ethan Hyams|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LB #46 Deuce Dyce|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|TE #48 Matthew Lusardi|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #48 Ryan Harrington|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LS #49 Eli Gilmour|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DB #49 Eric Williams|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #50 Ja'Marion Kennedy|Exempt||Exempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #51 Devin McRae|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #52 Dallas Afalava|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #52 Uber Ajongo|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #55 Kadear Dembele|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #55 Tolu Olajide|Probable||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #56 Ethan Calloway|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|LS #59 Wyatt Freeman|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #60 Will Saba|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #62 Jaishaun Offutt|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #64 Ryan Berger|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #65 Clinton Richard|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #67 Elliot Demaine|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #68 Luke Beemer|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #69 Dalton DeBoer|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #70 Will Way|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #71 Sydir Mitchell|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #72 Aidan Martin|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #73 George Steih|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #74 John Ohnegian|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #75 Derrell Johnson II|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #76 Fletcher Turk|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #77 Dylan Durbin|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #78 Jack Hines|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|OL #79 Langston Hogg|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #80 Braxton Winston III|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|TE #81 Landon Morris|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #82 Devin Goldston|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #83 Kobe Adeleke-Hokes|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|TE #84 Dominick Barry|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|TE #85 Will Loerzel|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|TE #86 Max Tillfeldt Retsler|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|TE #87 Charlie Wingfield|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|WR #88 Bryce Kania|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|TE #89 Brady Shust|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|K #90 Connor Calvert|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #91 Lucas Smalls-Allen|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #92 Sefa Sackey|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #93 Cade Holles|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #94 Zach Lohavichan|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #95 Brandon Smiley|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|P #96 Jack Ploszay|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #96 Cooper Long|Exempt||Exempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|K #97 Caleb Carlson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #97 Matt Herron|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #98 Christian Harris|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Wake Forest|Miami|DL #99 Josiah Pratt|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|RB #0 Girard Pringle Jr.|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #0 Omar Thornton|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #1 Malachi Toney|Probable||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #1 Mohamed Toure|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #2 Damari Brown|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|RB #2 Jordan Lyle|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #3 Bryce Fitzgerald|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #3 Joshua Moore|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|RB #4 Mark Fletcher Jr.|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #4 Cam Pruitt|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|QB #5 Luke Nickel|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #5 Justin Scott|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|RB #6 CharMar Brown|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #6 Xavier Lucas|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #7 Zechariah Poyser|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #7 Daylyn Upshaw|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #8 Vandrevius Jacobs|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #8 Marquise Lightfoot|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #9 Elija Lofton|Probable||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #9 Chase Smith|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|QB #10 Darian Mensah|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #10 Damon Wilson II|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #11 Kamal Bonner|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|QB #11 Dereon Coleman|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #12 Somourian Wingo|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #13 Asharri Charles|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #13 Vance Spafford|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #14 Israel Briggs|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|QB #15 Judd Anderson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #15 Brody Jennings|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #16 Ja'Boree Antoine|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #17 Ezekiel Marcelin Jr.|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #18 Cooper Barkate|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #18 Armondo Blount|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|QB #18 Joe Borchers|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|QB #18 Vinny Gonzalez|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #19 Milan Parris|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #19 Jaelen Waters|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #20 Chris Ewald Jr.|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|RB #20 Terrell Walden II|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|RB #21 Javian Mallory|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #21 Camdin Portis|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|K #22 Jake Weinberg|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #22 Kolby Luna|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #23 Dylan Day|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #24 Ethan O'Connor|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #25 JJ Dunnigan|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|RB #25 Chris Wheatley-Humphrey|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #27 Ryan Mack|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #28 Isaiah Taylor|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #29 Romanas "OJ" Frederique Jr.|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #30 Kellen Wiley Jr.|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #31 Herbert Scroggins III|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #32 Justin "JJ" Edwards|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #33 Booker Pickett Jr.|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #33 Nick Thomas|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #34 Jordan Campbell|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #35 Monroe Toney|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|RB #35 Jack Whitehouse|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #36 Takai Azziz|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #37 Cortez Redding|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #37 Brenden Cook|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|38 #38 Karsten Busch|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #39 Casey Rizzi|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #40 Brennan Burton|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #40 Keshawn Stancil|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #42 Logan Nagle|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #43 Tyler Rowe|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #44 Tyson Bacon|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #44 Owen Ruskavich|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LB #45 Braylon Lamar|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LS #46 Adam Booker|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #47 Stone Stroud|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DB #48 Andres Williams|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #52 Isaac Chukwurah|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #53 Canon Pickett|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #55 Mykah Newton|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #55 JJ Sparks|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #56 Johnathan Cline|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #57 Rhys Woodrow|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #58 Ben Congdon|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|LS #59 Vance Diepenbrock|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #63 Samson Okunlola|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #64 Ralph Scroggins|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #65 Seuseu "SJ" Alofaituli|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #66 Max Buchanan|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #70 Joel Ervin|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #71 Jamal Meriweather|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #72 Demetrius Campbell|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #73 Jaden Wilkerson|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #74 Yerovi Valdes Alfonso|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #75 Jacob Hawks|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #76 Ryan Rodriguez|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #77 Juan Minaya|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #78 Matthew McCoy|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|OL #79 Jackson Cantwell|Questionable||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #80 Hunter Carver|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #81 Riply Luna|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|K #82 Jack Olsen|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #82 Dylan Reiman|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|WR #83 Tyran Evans|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #84 Jack Nickel|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #85 Jackson Carver|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #86 Cole McConathy II|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #87 Gavin Mueller|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|TE #88 Luka Gilbert|Out||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #88 DeAnthony Lafayette|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #91 Jarquez Carter|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #92 Samuel Coufal|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #93 Fred Sainteus|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|P #94 Dylan Joyce|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|P #96 Tucker Tevepaugh|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #97 Keona Davis|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|K #97 Will Rocha|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
+2026-12-03T19:30:43Z|2026-12-02|Initial|20:00:00|Miami|Wake Forest|DL #99 Ahmad Moten Sr.|Available||NonExempt|new|2026-12-05|Charlotte, NC|12:00:00|ACC|ET
