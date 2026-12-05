@@ -73,3 +73,9 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-05T09:34:57Z|20261207|401892878|Blue Jackets @ Lightning|CBJ|TB|Cam Talbot|5734|Expected|Andrei Vasilevskiy|2976847|Expected|SCHEDULED
 2026-12-05T09:34:57Z|20261207|401892879|Devils @ Rangers|NJ|NYR|Connor Hellebuyck|3020225|Expected|Dylan Garand|4697705|Expected|SCHEDULED
 2026-12-05T09:34:57Z|20261207|401892880|Capitals @ Canucks|WSH|VAN|Logan Thompson|4272888|Expected|Leevi Merilainen|4894703|Expected|SCHEDULED
+2026-12-05T18:26:16Z|20261205|401892859|Red Wings @ Bruins|DET|BOS|John Gibson|2590824|Confirmed|Jeremy Swayman|4712036|Confirmed|IN_PROGRESS
+2026-12-05T18:26:16Z|20261205|401892860|Panthers @ Canadiens|FLA|MTL|Akira Schmid|4587845|Confirmed|Jacob Fowler|5188437|Confirmed|IN_PROGRESS
+2026-12-05T18:26:16Z|20261205|401892861|Blue Jackets @ Predators|CBJ|NSH|Cam Talbot|5734|Confirmed|Juuse Saros|3042109|Expected|SCHEDULED
+2026-12-05T18:26:16Z|20261205|401892864|Lightning @ Senators|TB|OTT|Andrei Vasilevskiy|2976847|Expected|Linus Ullmark|3069285|Confirmed|SCHEDULED
+2026-12-05T18:26:16Z|20261205|401892866|Maple Leafs @ Hurricanes|TOR|CAR|Anthony Stolarz|3067313|Confirmed|Brandon Bussi|4996097|Expected|SCHEDULED
+2026-12-05T18:26:16Z|20261205|401892868|Flyers @ Wild|PHI|MIN|Joseph Woll|4271575|Confirmed|Filip Gustavsson|4272674|Expected|SCHEDULED
