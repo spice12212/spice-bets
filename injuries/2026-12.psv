@@ -582,3 +582,86 @@ stamp|sport|teamId|team|player|pos|status|prevStatus|comment
 2026-12-06T07:58:48Z|nhl|14|Ottawa Senators|Warren Foegele|LW|Out|Injured Reserve|out
 2026-12-06T07:58:48Z|nhl|20|Tampa Bay Lightning|Emil Lilleberg|D|Out||out
 2026-12-06T07:58:48Z|nhl|22|Vancouver Canucks|Jake DeBrusk|LW|Out||DeBrusk (lower body) won't play in Saturday's game against Dallas.
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|Jack Strand|QB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|Cameron Williams|OL|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|Robert Longerbeam|CB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|Darren Hall|S|Out||inactive
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|Cameron Thomas|DE|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|DeMarcco Hellams|S|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|Matthew Bergeron|G|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|Zachariah Branch|WR|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|1|Atlanta Falcons|Michael Penix Jr.|QB|Active|Questionable|Penix (back) is expected to play Sunday against Detroit, barring a surprise, Jeremy Fowler of ESPN reports.
+2026-12-06T16:50:24Z|nfl|4|Cincinnati Bengals|Connor Lew|C|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|4|Cincinnati Bengals|Brian Parker II|OT|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|4|Cincinnati Bengals|Landon Robinson|DT|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|4|Cincinnati Bengals|Jalen Davis|CB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|4|Cincinnati Bengals|Joe Burrow|QB|Active|Questionable|Burrow (ankle) is in line to start Sunday's game against the Browns, Adam Schefter of ESPN reports.
+2026-12-06T16:50:24Z|nfl|4|Cincinnati Bengals|Tee Higgins|WR|Out|Questionable|Higgins (hamstring) is expected to play in Sunday's game against the Browns, Ian Rapoport of NFL Network reports.
+2026-12-06T16:50:24Z|nfl|5|Cleveland Browns|Taylen Green|QB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|5|Cleveland Browns|Jimmy Horn Jr.|WR|Out||inactive
+2026-12-06T16:50:24Z|nfl|5|Cleveland Browns|Noah Igbinoghene|CB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|5|Cleveland Browns|Justin Jefferson|LB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|5|Cleveland Browns|Denzel Boston|WR|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|5|Cleveland Browns|Parker Brailsford|C|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|30|Jacksonville Jaguars|Albert Regis|DT|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|30|Jacksonville Jaguars|Jalen Huskey|S|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|30|Jacksonville Jaguars|Kaevon Merriweather|S|Out|Questionable|inactive
+2026-12-06T16:50:24Z|nfl|30|Jacksonville Jaguars|Caleb Ransaw|S|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|30|Jacksonville Jaguars|Patrick Mekari|G|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|24|Los Angeles Chargers|Jaleel McLaughlin|RB|Out||inactive
+2026-12-06T16:50:24Z|nfl|24|Los Angeles Chargers|Bud Dupree|LB|Out|Questionable|inactive
+2026-12-06T16:50:24Z|nfl|24|Los Angeles Chargers|David Njoku|TE|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|24|Los Angeles Chargers|Tarheeb Still|CB|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|24|Los Angeles Chargers|Jake Browning|QB|Out||inactive
+2026-12-06T16:50:24Z|nfl|24|Los Angeles Chargers|Travis Burke|OT|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|24|Los Angeles Chargers|Tre' Harris|WR|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|24|Los Angeles Chargers|Justin Herbert|QB|Active|Questionable|Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports.
+2026-12-06T16:50:24Z|nfl|18|New Orleans Saints|Quincy Riley|CB|Out|Questionable|inactive
+2026-12-06T16:50:24Z|nfl|18|New Orleans Saints|Nathan Shepherd|DT|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|18|New Orleans Saints|Easton Kilty|OT|Out||inactive
+2026-12-06T16:50:24Z|nfl|18|New Orleans Saints|Asim Richards|OT|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|18|New Orleans Saints|Martin Emerson Jr.|CB|Out|Questionable|inactive
+2026-12-06T16:50:24Z|nfl|18|New Orleans Saints|Jaylan Ford|LB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|19|New York Giants|Theo Johnson|TE|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|19|New York Giants|Francis Mauigoa|OT|Out|Questionable|inactive
+2026-12-06T16:50:24Z|nfl|19|New York Giants|J.C. Davis|OT|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|19|New York Giants|Deonte Banks|CB|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|19|New York Giants|Malik Nabers|WR|Active|Questionable|Nabers (heel) is listed as active Sunday against the 49ers, Mike Garafolo of NFL Network reports.
+2026-12-06T16:50:24Z|nfl|25|San Francisco 49ers|Mike Evans|WR|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|27|Tampa Bay Buccaneers|Easton Stick|QB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|27|Tampa Bay Buccaneers|Elijah Roberts|DE|Out||inactive
+2026-12-06T16:50:24Z|nfl|27|Tampa Bay Buccaneers|JJ Roberts|S|Out||inactive
+2026-12-06T16:50:24Z|nfl|27|Tampa Bay Buccaneers|Billy Schrauth|G|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|27|Tampa Bay Buccaneers|DeMonte Capehart|DT|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|27|Tampa Bay Buccaneers|Jalen McMillan|WR|Active|Questionable|
+2026-12-06T16:50:24Z|nfl|10|Tennessee Titans|Alontae Taylor|CB|Out|Questionable|inactive
+2026-12-06T16:50:24Z|nfl|10|Tennessee Titans|John Franklin-Myers|DE|Out|Questionable|inactive
+2026-12-06T16:50:24Z|nfl|10|Tennessee Titans|Jaylon Jones|CB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|10|Tennessee Titans|Terrell Burgess|S|Out|Questionable|inactive
+2026-12-06T16:50:24Z|nfl|10|Tennessee Titans|Carnell Tate|WR|Active|Questionable|Tate (shoulder/neck) remains listed as questionable but is in line to play in Sunday's game against the Commanders, Cameron Wolfe of NFL Network reports.
+2026-12-06T16:50:24Z|nfl|28|Washington Commanders|Tanoa Togiai|G|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|28|Washington Commanders|Athan Kaliakmanis|QB|Out|Active|inactive
+2026-12-06T16:50:24Z|nfl|28|Washington Commanders|Esa Pole|OT|Out||inactive
+2026-12-06T16:50:24Z|nfl|28|Washington Commanders|Robert Henry Jr.|RB|Out|Active|inactive
+2026-12-06T16:50:24Z|nba|8|Detroit Pistons|Javonte Green|G|Day-To-Day|Out|Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.
+2026-12-06T16:50:24Z|nba|22|Portland Trail Blazers|Jrue Holiday|G|Day-To-Day|Out|Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.
+2026-12-06T16:50:24Z|nhl|3|Calgary Flames|Brennan Othmann|LW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|7|Carolina Hurricanes|Nikolaj Ehlers|LW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|7|Carolina Hurricanes|Andrei Svechnikov|LW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|17|Colorado Avalanche|Fedor Svechkov|C|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|5|Detroit Red Wings|Michael Rasmussen|C|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|5|Detroit Red Wings|William Wallinder|D|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|30|Minnesota Wild|Yakov Trenin|C|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|10|Montreal Canadiens|Zack Bolduc|RW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|27|Nashville Predators|Nino Niederreiter|RW|Day-To-Day||day-to-day
+2026-12-06T16:50:24Z|nhl|12|New York Islanders|Ryan Pulock|D|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|13|New York Rangers|Adam Fox|D|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|15|Philadelphia Flyers|Noel Acciari|C|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|20|Tampa Bay Lightning|Nikita Kucherov|RW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|20|Tampa Bay Lightning|Anthony Cirelli|C|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|20|Tampa Bay Lightning|Sam O'Reilly|RW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|21|Toronto Maple Leafs|Gavin McKenna|LW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|129764|Utah Mammoth|Kailer Yamamoto|RW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|22|Vancouver Canucks|Jake DeBrusk|LW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|37|Vegas Golden Knights|Mark Stone|RW|Day-To-Day|Out|day-to-day
+2026-12-06T16:50:24Z|nhl|37|Vegas Golden Knights|Nic Dowd|C|Day-To-Day|Out|day-to-day
