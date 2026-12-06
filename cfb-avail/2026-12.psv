@@ -958,3 +958,13 @@ stamp|publishDate|reportType|postedTime|team|opp|player|status|prevStatus|exempt
 2026-12-05T18:26:16Z|2026-12-05|Game Day|11:00:00|Buffalo|Toledo|DL #97 Christopher Climes|Available||NonExempt|new|2026-12-05|Detroit, MI|12:00:00|MAC|ET
 2026-12-05T18:26:16Z|2026-12-05|Game Day|11:00:00|Buffalo|Toledo|DT #98 Mason Naple|Available||NonExempt|new|2026-12-05|Detroit, MI|12:00:00|MAC|ET
 2026-12-05T18:26:16Z|2026-12-05|Game Day|11:00:00|Buffalo|Toledo|DT #99 Cornell Evans|Available||NonExempt|new|2026-12-05|Detroit, MI|12:00:00|MAC|ET
+2026-12-06T00:26:27Z|2026-12-05|Game Day|13:30:00|Texas|Georgia|EDG #1 Colin Simmons|Available|Questionable|NonExempt|change|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|13:30:00|Texas|Georgia|EDG #19 Zina Umeozulu|Available|Probable|NonExempt|change|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|13:30:00|Texas|Georgia|OL #73 Brandon Baker|Available|Questionable|NonExempt|change|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|13:30:00|Texas|Georgia|OL #77 Andre Cojoe|Available|Questionable|NonExempt|change|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|13:30:00|Georgia|Texas|RB #3 Nate Frazier|Game Time Decision|Questionable|NonExempt|change|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|13:30:00|Georgia|Texas|WR #8 Landon Roldan|Game Time Decision|Questionable|NonExempt|change|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|13:30:00|Georgia|Texas|OL #74 Drew Bobo|Game Time Decision|Questionable|NonExempt|change|2026-12-05|Atlanta, GA|15:00:00|SEC|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|17:00:00|Indiana|UCLA|DB #4 A.J. Harris|Out|Doubtful|NonExempt|change|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|17:00:00|Indiana|UCLA|DL #18 Kellan Wyatt|Available|Probable|NonExempt|change|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
+2026-12-06T00:26:27Z|2026-12-05|Game Day|17:00:00|UCLA|Indiana|LB #9 Jalen Woods|Game Time Decision|Doubtful|NonExempt|change|2026-12-05|Indianapolis, IN|19:00:00|B10|CT
