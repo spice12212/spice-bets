@@ -104,3 +104,7 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-06T07:58:48Z|20261208|401892889|Oilers @ Wild|EDM|MIN|Devon Levi|4894487|Expected|Jesper Wallstedt|4874737|Expected|SCHEDULED
 2026-12-06T07:58:48Z|20261208|401892890|Kraken @ Sharks|SEA|SJ|Joey Daccord|3942073|Expected|Yaroslav Askarov|4697394|Expected|SCHEDULED
 2026-12-06T16:50:24Z|20261206|401892873|Senators @ Canadiens|OTT|MTL|Samuel Ersson|4587815|Confirmed|Jakub Dobes|4697686|Confirmed|SCHEDULED
+2026-12-06T23:05:32Z|20261206|401892871|Sharks @ Penguins|SJ|PIT|Yaroslav Askarov|4697394|Confirmed|Sergei Murashov|5188366|Confirmed|FINAL
+2026-12-06T23:05:32Z|20261206|401892872|Predators @ Blues|NSH|STL|Justus Annunen|4393408|Confirmed|Jordan Binnington|2590874|Confirmed|END_PERIOD
+2026-12-06T23:05:32Z|20261206|401892874|Oilers @ Blackhawks|EDM|CHI|Devon Levi|4894487|Confirmed|Spencer Knight|4565234|Expected|SCHEDULED
+2026-12-06T23:05:32Z|20261206|401892876|Sabres @ Kraken|BUF|SEA|Ukko-Pekka Luukkonen|4233889|Expected|Nikke Kokko|5080225|Expected|SCHEDULED
