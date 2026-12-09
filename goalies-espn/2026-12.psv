@@ -147,3 +147,7 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-09T01:41:05Z|20261208|401892889|Oilers @ Wild|EDM|MIN|Devon Levi|4894487|Confirmed|Jesper Wallstedt|4874737|Confirmed|IN_PROGRESS
 2026-12-09T01:41:05Z|20261208|401892890|Kraken @ Sharks|SEA|SJ|Nikke Kokko|5080225|Expected|Yaroslav Askarov|4697394|Confirmed|SCHEDULED
 2026-12-09T01:41:05Z|20261209|401892891|Red Wings @ Devils|DET|NJ|Daniil Tarasov|4587994|Confirmed|Connor Hellebuyck|3020225|Expected|SCHEDULED
+2026-12-09T13:41:04Z|20261211|401892905|Rangers @ Red Wings|NYR|DET|Joonas Korpisalo|3069266|Expected|John Gibson|2590824|Expected|SCHEDULED
+2026-12-09T13:41:04Z|20261211|401892906|Flames @ Flyers|CGY|PHI|Dustin Wolf|4587952|Expected|Joseph Woll|4271575|Expected|SCHEDULED
+2026-12-09T13:41:04Z|20261211|401892907|Islanders @ Hurricanes|NYI|CAR|Semyon Varlamov|3759|Expected|Pyotr Kochetkov|4565259|Expected|SCHEDULED
+2026-12-09T13:41:04Z|20261211|401892908|Kings @ Sharks|LA|SJ|Darcy Kuemper|2610321|Expected|Yaroslav Askarov|4697394|Expected|SCHEDULED
