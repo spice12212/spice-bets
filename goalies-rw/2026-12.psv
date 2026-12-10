@@ -104,3 +104,6 @@ stamp|date|game|awayAbbr|homeAbbr|awayG|awayStat|homeG|homeStat|kind
 2026-12-09T13:41:04Z|2026-12-09|DET @ NJD|DET|NJD|Daniil Tarasov|Confirmed|Connor Hellebuyck|Expected|first
 2026-12-09T13:41:04Z|2026-12-09|TOR @ DAL|TOR|DAL|Anthony Stolarz|Expected|Jake Oettinger|Expected|first
 2026-12-09T13:41:04Z|2026-12-09|SJS @ LAK|SJS|LAK|Alex Nedeljkovic|Expected|Darcy Kuemper|Expected|first
+2026-12-10T04:38:02Z|2026-12-09|DET @ NJD|DET|NJD|Daniil Tarasov|Confirmed|Connor Hellebuyck|Confirmed|status
+2026-12-10T04:38:02Z|2026-12-09|TOR @ DAL|TOR|DAL|Sergei Bobrovsky|Confirmed|Jake Oettinger|Confirmed|name
+2026-12-10T04:38:02Z|2026-12-09|SJS @ LAK|SJS|LAK|Yaroslav Askarov|Confirmed|Darcy Kuemper|Confirmed|name
