@@ -191,3 +191,17 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-12T03:37:11Z|20261212|401892910|Canadiens @ Blue Jackets|MTL|CBJ|Jakub Dobes|4697686|Confirmed|Cam Talbot|5734|Expected|SCHEDULED
 2026-12-12T03:37:11Z|20261212|401892912|Jets @ Wild|WPG|MIN|Stuart Skinner|4268767|Expected|Jesper Wallstedt|4874737|Confirmed|SCHEDULED
 2026-12-12T03:37:11Z|20261212|401892921|Predators @ Kraken|NSH|SEA|Juuse Saros|3042109|Expected|Philipp Grubauer|5657|Expected|SCHEDULED
+2026-12-12T18:57:25Z|20261212|401892909|Devils @ Bruins|NJ|BOS|Connor Hellebuyck|3020225|Confirmed|Jeremy Swayman|4712036|Confirmed|END_PERIOD
+2026-12-12T18:57:25Z|20261212|401892910|Canadiens @ Blue Jackets|MTL|CBJ|Jakub Dobes|4697686|Confirmed|Cam Talbot|5734|Confirmed|END_PERIOD
+2026-12-12T18:57:25Z|20261212|401892912|Jets @ Wild|WPG|MIN|Nico Daws|4697683|Expected|Jesper Wallstedt|4874737|Confirmed|SCHEDULED
+2026-12-12T18:57:25Z|20261212|401892914|Golden Knights @ Maple Leafs|VGK|TOR|Carter Hart|4064582|Expected|Anthony Stolarz|3067313|Confirmed|SCHEDULED
+2026-12-12T18:57:25Z|20261212|401892915|Oilers @ Senators|EDM|OTT|Devon Levi|4894487|Confirmed|Linus Ullmark|3069285|Confirmed|SCHEDULED
+2026-12-12T18:57:25Z|20261212|401892916|Panthers @ Red Wings|FLA|DET|Jacob Markstrom|5452|Confirmed|John Gibson|2590824|Expected|SCHEDULED
+2026-12-12T18:57:25Z|20261212|401892917|Utah @ Blackhawks|UTA|CHI|Karel Vejmelka|3942065|Expected|Spencer Knight|4565234|Confirmed|SCHEDULED
+2026-12-12T18:57:25Z|20261212|401892918|Blues @ Stars|STL|DAL|Joel Hofer|4587909|Confirmed|Jake Oettinger|4196914|Confirmed|SCHEDULED
+2026-12-12T18:57:25Z|20261212|401892919|Capitals @ Avalanche|WSH|COL|Logan Thompson|4272888|Expected|Ilya Nabokov|5216913|Confirmed|SCHEDULED
+2026-12-12T18:57:25Z|20261214|401892926|Sabres @ Senators|BUF|OTT|Ukko-Pekka Luukkonen|4233889|Expected|Linus Ullmark|3069285|Expected|SCHEDULED
+2026-12-12T18:57:25Z|20261214|401892927|Panthers @ Flyers|FLA|PHI|Jacob Markstrom|5452|Expected|Joseph Woll|4271575|Expected|SCHEDULED
+2026-12-12T18:57:25Z|20261214|401892928|Oilers @ Canadiens|EDM|MTL|Devon Levi|4894487|Expected|Jacob Fowler|5188437|Expected|SCHEDULED
+2026-12-12T18:57:25Z|20261214|401892929|Utah @ Avalanche|UTA|COL|Karel Vejmelka|3942065|Expected|Scott Wedgewood|5622|Expected|SCHEDULED
+2026-12-12T18:57:25Z|20261214|401892930|Canucks @ Sharks|VAN|SJ|Leevi Merilainen|4894703|Expected|Yaroslav Askarov|4697394|Expected|SCHEDULED
