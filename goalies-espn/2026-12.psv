@@ -184,3 +184,10 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-11T10:20:40Z|20261213|401892923|Blue Jackets @ Rangers|CBJ|NYR|Jet Greaves|4894366|Expected|Joonas Korpisalo|3069266|Expected|SCHEDULED
 2026-12-11T10:20:40Z|20261213|401892924|Ducks @ Maple Leafs|ANA|TOR|Ville Husso|3151137|Expected|Sergei Bobrovsky|5571|Expected|SCHEDULED
 2026-12-11T10:20:40Z|20261213|401892925|Lightning @ Blues|TB|STL|Dennis Hildeby|5174160|Expected|Jordan Binnington|2590874|Expected|SCHEDULED
+2026-12-12T03:37:11Z|20261211|401892905|Rangers @ Red Wings|NYR|DET|Joonas Korpisalo|3069266|Confirmed|Daniil Tarasov|4587994|Confirmed|FINAL
+2026-12-12T03:37:11Z|20261211|401892906|Flames @ Flyers|CGY|PHI|Devin Cooley|4319911|Confirmed|Joseph Woll|4271575|Confirmed|FINAL
+2026-12-12T03:37:11Z|20261211|401892907|Islanders @ Hurricanes|NYI|CAR|Semyon Varlamov|3759|Confirmed|Brandon Bussi|4996097|Confirmed|FINAL
+2026-12-12T03:37:11Z|20261211|401892908|Kings @ Sharks|LA|SJ|Darcy Kuemper|2610321|Confirmed|Alex Nedeljkovic|3114994|Confirmed|IN_PROGRESS
+2026-12-12T03:37:11Z|20261212|401892910|Canadiens @ Blue Jackets|MTL|CBJ|Jakub Dobes|4697686|Confirmed|Cam Talbot|5734|Expected|SCHEDULED
+2026-12-12T03:37:11Z|20261212|401892912|Jets @ Wild|WPG|MIN|Stuart Skinner|4268767|Expected|Jesper Wallstedt|4874737|Confirmed|SCHEDULED
+2026-12-12T03:37:11Z|20261212|401892921|Predators @ Kraken|NSH|SEA|Juuse Saros|3042109|Expected|Philipp Grubauer|5657|Expected|SCHEDULED
