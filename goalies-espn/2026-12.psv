@@ -217,3 +217,7 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-13T07:53:33Z|20261215|401892939|Maple Leafs @ Wild|TOR|MIN|Anthony Stolarz|3067313|Expected|Jesper Wallstedt|4874737|Expected|SCHEDULED
 2026-12-13T07:53:33Z|20261215|401892940|Islanders @ Utah|NYI|UTA|Ilya Sorokin|3151981|Expected|Sebastian Cossa|4874732|Expected|SCHEDULED
 2026-12-13T07:53:33Z|20261215|401892941|Capitals @ Stars|WSH|DAL|Logan Thompson|4272888|Expected|Jake Oettinger|4196914|Expected|SCHEDULED
+2026-12-13T23:30:34Z|20261213|401892922|Bruins @ Hurricanes|BOS|CAR|Michael DiPietro|4392765|Confirmed|Pyotr Kochetkov|4565259|Confirmed|FINAL
+2026-12-13T23:30:34Z|20261213|401892923|Blue Jackets @ Rangers|CBJ|NYR|Jet Greaves|4894366|Confirmed|Dylan Garand|4697705|Confirmed|IN_PROGRESS
+2026-12-13T23:30:34Z|20261213|401892924|Ducks @ Maple Leafs|ANA|TOR|Lukas Dostal|4588165|Expected|Sergei Bobrovsky|5571|Confirmed|SCHEDULED
+2026-12-13T23:30:34Z|20261214|401892926|Sabres @ Senators|BUF|OTT|Colten Ellis|4736758|Expected|Linus Ullmark|3069285|Expected|SCHEDULED

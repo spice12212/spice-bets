@@ -143,3 +143,6 @@ stamp|date|game|awayAbbr|homeAbbr|awayG|awayStat|homeG|homeStat|kind
 2026-12-13T07:53:33Z|2026-12-13|CBJ @ NYR|CBJ|NYR|Jet Greaves|Expected|Joonas Korpisalo|Expected|first
 2026-12-13T07:53:33Z|2026-12-13|ANA @ TOR|ANA|TOR|Lukas Dostal|Expected|Sergei Bobrovsky|Expected|first
 2026-12-13T07:53:33Z|2026-12-13|TBL @ STL|TBL|STL|Dennis Hildeby|Expected|Jordan Binnington|Expected|first
+2026-12-13T23:30:34Z|2026-12-13|BOS @ CAR|BOS|CAR|Michael DiPietro|Confirmed|Pyotr Kochetkov|Confirmed|status
+2026-12-13T23:30:34Z|2026-12-13|CBJ @ NYR|CBJ|NYR|Jet Greaves|Confirmed|Dylan Garand|Confirmed|name
+2026-12-13T23:30:34Z|2026-12-13|ANA @ TOR|ANA|TOR|Lukas Dostal|Expected|Sergei Bobrovsky|Confirmed|status
