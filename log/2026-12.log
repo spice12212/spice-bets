@@ -25,3 +25,4 @@
 2026-12-13T23:30:34Z | news +56 (nfl=33/50 ncaaf=2/50 mlb=0/50 nhl=12/50 nba=9/50) | injuries +204 (nfl=800 ncaaf=3 nba=95 nhl=111 mlb=149) | goalies-espn +4 (20 games) | goalies-rw +3 (4 games) | cfb-avail PARSED 0 ROWS (7/7 confs)
 2026-12-14T10:56:27Z | news +74 (nfl=39/50 ncaaf=2/50 mlb=0/50 nhl=14/50 nba=19/50) | injuries +30 (nfl=800 ncaaf=3 nba=96 nhl=110 mlb=149) | goalies-espn +4 (20 games) | goalies-rw +5 (5 games) | cfb-avail PARSED 0 ROWS (7/7 confs)
 2026-12-15T08:19:46Z | news +125 (nfl=42/50 ncaaf=23/50 mlb=1/50 nhl=14/50 nba=45/50) | injuries +183 (nfl=800 ncaaf=3 nba=94 nhl=91 mlb=149) | goalies-espn +11 (23 games) | goalies-rw +11 (11 games) | cfb-avail PARSED 0 ROWS (7/7 confs)
+2026-12-16T03:51:35Z | news +104 (nfl=35/50 ncaaf=26/50 mlb=1/50 nhl=23/50 nba=19/50) | injuries +122 (nfl=800 ncaaf=3 nba=99 nhl=86 mlb=149) | goalies-espn +12 (23 games) | goalies-rw +11 (11 games) | cfb-avail +3 (118 rows, 7/7 confs)

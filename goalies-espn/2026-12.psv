@@ -236,3 +236,15 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-15T08:19:46Z|20261217|401892948|Maple Leafs @ Devils|TOR|NJ|Anthony Stolarz|3067313|Expected|Connor Hellebuyck|3020225|Expected|SCHEDULED
 2026-12-15T08:19:46Z|20261217|401892952|Stars @ Oilers|DAL|EDM|Jake Oettinger|4196914|Expected|Devon Levi|4894487|Expected|SCHEDULED
 2026-12-15T08:19:46Z|20261217|401892953|Hurricanes @ Utah|CAR|UTA|Pyotr Kochetkov|4565259|Expected|Karel Vejmelka|3942065|Expected|SCHEDULED
+2026-12-16T03:51:35Z|20261215|401892931|Panthers @ Bruins|FLA|BOS|Jacob Markstrom|5452|Confirmed|Jeremy Swayman|4712036|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892932|Flames @ Sabres|CGY|BUF|Dustin Wolf|4587952|Confirmed|Ukko-Pekka Luukkonen|4233889|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892934|Rangers @ Devils|NYR|NJ|Joonas Korpisalo|3069266|Confirmed|Connor Hellebuyck|3020225|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892935|Lightning @ Penguins|TB|PIT|Andrei Vasilevskiy|2976847|Confirmed|Arturs Silovs|4576894|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892936|Hurricanes @ Blue Jackets|CAR|CBJ|Pyotr Kochetkov|4565259|Confirmed|Jet Greaves|4894366|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892933|Kings @ Red Wings|LA|DET|Darcy Kuemper|2610321|Confirmed|Michal Postava|5302578|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892937|Jets @ Blues|WPG|STL|Stuart Skinner|4268767|Confirmed|Joel Hofer|4587909|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892938|Kraken @ Predators|SEA|NSH|Philipp Grubauer|5657|Confirmed|Juuse Saros|3042109|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892939|Maple Leafs @ Wild|TOR|MIN|Anthony Stolarz|3067313|Confirmed|Jesper Wallstedt|4874737|Confirmed|FINAL
+2026-12-16T03:51:35Z|20261215|401892940|Islanders @ Utah|NYI|UTA|Ilya Sorokin|3151981|Confirmed|Sebastian Cossa|4874732|Confirmed|END_PERIOD
+2026-12-16T03:51:35Z|20261215|401892941|Capitals @ Stars|WSH|DAL|Logan Thompson|4272888|Confirmed|Jake Oettinger|4196914|Confirmed|IN_PROGRESS
+2026-12-16T03:51:35Z|20261217|401892949|Kings @ Penguins|LA|PIT|Darcy Kuemper|2610321|Expected|Sergei Murashov|5188366|Expected|SCHEDULED
