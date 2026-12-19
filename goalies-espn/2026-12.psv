@@ -343,3 +343,9 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-19T18:51:26Z|20261219|401892969|Sharks @ Canucks|SJ|VAN|Yaroslav Askarov|4697394|Expected|Leevi Merilainen|4894703|Confirmed|SCHEDULED
 2026-12-19T18:51:26Z|20261220|401892971|Lightning @ Red Wings|TB|DET|Mads Sogaard|4565260|Expected|John Gibson|2590824|Expected|SCHEDULED
 2026-12-19T18:51:26Z|20261220|401892974|Predators @ Devils|NSH|NJ|Juuse Saros|3042109|Expected|Connor Hellebuyck|3020225|Expected|SCHEDULED
+2026-12-19T21:54:15Z|20261219|401892961|Bruins @ Devils|BOS|NJ|Michael DiPietro|4392765|Confirmed|Jake Allen|5111|Confirmed|FINAL
+2026-12-19T21:54:15Z|20261219|401892962|Flames @ Panthers|CGY|FLA|Devin Cooley|4319911|Confirmed|Jacob Markstrom|5452|Confirmed|FINAL
+2026-12-19T21:54:15Z|20261219|401892963|Utah @ Oilers|UTA|EDM|Karel Vejmelka|3942065|Confirmed|Tristan Jarry|3042020|Confirmed|IN_PROGRESS
+2026-12-19T21:54:15Z|20261219|401892968|Stars @ Jets|DAL|WPG|Jake Oettinger|4196914|Confirmed|Stuart Skinner|4268767|Confirmed|SCHEDULED
+2026-12-19T21:54:15Z|20261219|401892969|Sharks @ Canucks|SJ|VAN|Yaroslav Askarov|4697394|Confirmed|Leevi Merilainen|4894703|Confirmed|SCHEDULED
+2026-12-19T21:54:15Z|20261220|401892977|Kraken @ Avalanche|SEA|COL|Philipp Grubauer|5657|Expected|Ilya Nabokov|5216913|Confirmed|SCHEDULED
