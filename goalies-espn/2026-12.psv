@@ -355,3 +355,14 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-20T00:30:13Z|20261219|401892966|Kings @ Blue Jackets|LA|CBJ|Anton Forsberg|3036851|Confirmed|Jet Greaves|4894366|Confirmed|IN_PROGRESS
 2026-12-20T00:30:13Z|20261219|401892967|Canadiens @ Wild|MTL|MIN|Jacob Fowler|5188437|Confirmed|Jesper Wallstedt|4874737|Confirmed|IN_PROGRESS
 2026-12-20T00:30:13Z|20261219|401892968|Stars @ Jets|DAL|WPG|Jake Oettinger|4196914|Confirmed|Stuart Skinner|4268767|Confirmed|IN_PROGRESS
+2026-12-20T05:30:16Z|20261222|401892983|Blues @ Lightning|STL|TB|Jordan Binnington|2590874|Expected|Andrei Vasilevskiy|2976847|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892984|Bruins @ Islanders|BOS|NYI|Jeremy Swayman|4712036|Expected|Ilya Sorokin|3151981|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892985|Devils @ Rangers|NJ|NYR|Connor Hellebuyck|3020225|Expected|Joonas Korpisalo|3069266|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892986|Sabres @ Penguins|BUF|PIT|Ukko-Pekka Luukkonen|4233889|Expected|Sergei Murashov|5188366|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892987|Canadiens @ Blue Jackets|MTL|CBJ|Jacob Fowler|5188437|Expected|Jet Greaves|4894366|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892988|Maple Leafs @ Red Wings|TOR|DET|Sergei Bobrovsky|5571|Expected|Daniil Tarasov|4587994|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892989|Jets @ Predators|WPG|NSH|Stuart Skinner|4268767|Expected|Juuse Saros|3042109|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892990|Flames @ Stars|CGY|DAL|Dustin Wolf|4587952|Expected|Jake Oettinger|4196914|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892991|Kings @ Wild|LA|MIN|Anton Forsberg|3036851|Expected|Jesper Wallstedt|4874737|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892993|Golden Knights @ Ducks|VGK|ANA|Adin Hill|3939714|Expected|Ville Husso|3151137|Expected|SCHEDULED
+2026-12-20T05:30:16Z|20261222|401892992|Sharks @ Kraken|SJ|SEA|Yaroslav Askarov|4697394|Expected|Philipp Grubauer|5657|Expected|SCHEDULED
