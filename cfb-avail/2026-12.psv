@@ -971,3 +971,107 @@ stamp|publishDate|reportType|postedTime|team|opp|player|status|prevStatus|exempt
 2026-12-16T03:51:35Z|2026-12-15|Game Day|20:00:00|Buffalo||LB #52 Jack Garbolino|Out|Available|NonExempt|change|2026-12-15|Frisco, TX|21:00:00|MAC|ET
 2026-12-16T03:51:35Z|2026-12-15|Game Day|20:00:00|Buffalo||OL #74 Nino Francavilla|Out|Available|NonExempt|change|2026-12-15|Frisco, TX|21:00:00|MAC|ET
 2026-12-16T03:51:35Z|2026-12-15|Game Day|20:00:00|Buffalo||DT #96 Charlton Goodell|Available|Out|NonExempt|change|2026-12-15|Frisco, TX|21:00:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #0 Brenden Anes|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||RB #0 AJ Green Jr.|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DB #1 Joshua Franklin|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #1 Emazon Littlejohn|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #2 Aveion Chenault|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #2 Scoop Gardner Jr.|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #3 Keivin Boone-Nelson II|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #4 Austin Alexander|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||RB #4 Cole Cabana|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #5 Justyce Betts|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #5 Kordell Gouldsby|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||RB #6 Jalen Buckley|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #6 Joey Pope|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #7 Baylin Brooks|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DL #7 Gian Carter|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #8 Egypt Nelson|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||CB #8 Jarvarius Sims|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #9 Will Gerig|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #10 Teegan Haines|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||QB #10 Trey Petty|Questionable||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #11 Terence Marshall|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #11 Jermar McCarter|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||QB #12 Broc Lowry|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #12 Dillon Moore|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||QB #13 Mason Reynolds|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||CB #13 Jordon Thomas|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #14 Daeh McCullough|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #15 KJ Burley|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #15 Adam Parks|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||QB #16 Jaxson Dosh|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||CB #16 Brodon Moore|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||CB #17 Cam'ron Barber|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #17 Elijah Lucas|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #18 Micah Davis|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #19 Angelo Chapman|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #19 Braden Steely|Questionable||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||K #20 Palmer Domschke|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||CB #20 Willard Ferrell|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||RB #21 Chase Dawkins|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #21 CJ Miles Jr.|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||CB #22 Amarian Louis|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||RB #22 Donovan Triplett|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #23 Tahj Owens|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||RB #24 Ofa "Lolo" Mataele|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #24 Camari Patterson|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||P #25 Ryan Millmore|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #26 Kouri Crump|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||RB #27 JR Hays|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LS #28 Will Peterson|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #29 Trevon Collard|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||S #30 Keegan McCue|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #31 DeJuan Echoles Jr.|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||K #32 Dieter Kelly|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||K #33 Zak Zeman|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||P #34 Tanner Holt|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #35 Enese Tonga|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #36 Freddy Brown|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||CB #37 Carlos Mitchell Jr.|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #38 Breck Mallory|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #40 Cody Haworth|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #40 Nathan Sines|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DT #41 Zavian Tibbs|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #42 Gabe Welch|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #43 Chris Stewart|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #45 Andrew Baker|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #46 Max Baker|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LS #46 Drew Doyle|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||LB #47 Domanick Moon|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||CB #48 Tre Johnson|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||C #54 Alex Poholik|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DT #55 Blair Alexander|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #55 Jacob Bailey|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #57 Jake Chellman|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #58 Liam Vaughan|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #60 Brandon Smith|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #61 Jacob Krause|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #64 Nolan Miller|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #65 Jeremy Schleicher|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #66 Munachimdainanma Newman-Nwodika|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #67 Ryan Westrich|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #68 Gavin Beachner|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #70 KJ Kotalik|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #72 Gavin Dabo|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #73 Ben Roebuck|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #75 Spencer Beckeman|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #76 Chad Schuster|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #77 Hunter Whitenack|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||OL #78 Jacob Wilk|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||WR #80 Harper Hughes|Questionable||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #81 Michael Dersa|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #83 Ryan Brotherton|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #86 Ryan Rocheleau|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #87 Brady Rhoad|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #88 August Johanningsmeier|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #88 Nate Levicki|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||TE #89 Brennan Wooten|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DT #90 Jori Benson|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DL #91 Angelo Pugliano|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DL #93 Jayden Aswell|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DT #94 Ahmed Tounkara|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DL #95 DeShawn Robinson|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DL #96 Dalton Gustwiller|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DE #97 Noah Bishop|Out||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET
+2026-12-21T18:39:49Z|2026-12-21|Game Day|13:30:00|Western Michigan||DL #98 Dakari Frazier|Available||NonExempt|new|2026-12-21|Boise, ID|14:30:00|MAC|ET

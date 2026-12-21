@@ -386,3 +386,9 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-21T02:04:39Z|20261220|401892975|Rangers @ Islanders|NYR|NYI|Dylan Garand|4697705|Confirmed|Ilya Sorokin|3151981|Confirmed|IN_PROGRESS
 2026-12-21T02:04:39Z|20261220|401892976|Ducks @ Oilers|ANA|EDM|Lukas Dostal|4588165|Confirmed|Devon Levi|4894487|Confirmed|IN_PROGRESS
 2026-12-21T02:04:39Z|20261220|401892977|Kraken @ Avalanche|SEA|COL|Philipp Grubauer|5657|Confirmed|Ilya Nabokov|5216913|Confirmed|IN_PROGRESS
+2026-12-21T18:39:49Z|20261221|401892978|Capitals @ Maple Leafs|WSH|TOR|Logan Thompson|4272888|Confirmed|Sergei Bobrovsky|5571|Confirmed|SCHEDULED
+2026-12-21T18:39:49Z|20261221|401892979|Blues @ Panthers|STL|FLA|Jordan Binnington|2590874|Confirmed|Jacob Markstrom|5452|Confirmed|SCHEDULED
+2026-12-21T18:39:49Z|20261221|401892980|Blue Jackets @ Flyers|CBJ|PHI|Cam Talbot|5734|Confirmed|Joseph Woll|4271575|Expected|SCHEDULED
+2026-12-21T18:39:49Z|20261222|401892983|Blues @ Lightning|STL|TB|Joel Hofer|4587909|Confirmed|Dennis Hildeby|5174160|Expected|SCHEDULED
+2026-12-21T18:39:49Z|20261222|401892988|Maple Leafs @ Red Wings|TOR|DET|Anthony Stolarz|3067313|Expected|Michal Postava|5302578|Confirmed|SCHEDULED
+2026-12-21T18:39:49Z|20261222|401892991|Kings @ Wild|LA|MIN|Anton Forsberg|3036851|Expected|Jesper Wallstedt|4874737|Confirmed|SCHEDULED
