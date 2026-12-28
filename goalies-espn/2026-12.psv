@@ -490,3 +490,10 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-27T21:06:54Z|20261227|401893010|Senators @ Islanders|OTT|NYI|Linus Ullmark|3069285|Confirmed|Semyon Varlamov|3759|Expected|SCHEDULED
 2026-12-27T21:06:54Z|20261228|401893012|Golden Knights @ Wild|VGK|MIN|Carter Hart|4064582|Expected|Filip Gustavsson|4272674|Confirmed|SCHEDULED
 2026-12-27T21:06:54Z|20261229|401893028|Flyers @ Kraken|PHI|SEA|Dan Vladar|3942459|Expected|Philipp Grubauer|5657|Expected|SCHEDULED
+2026-12-28T01:05:37Z|20261227|401893005|Flyers @ Blackhawks|PHI|CHI|Joseph Woll|4271575|Confirmed|Spencer Knight|4565234|Confirmed|FINAL
+2026-12-28T01:05:37Z|20261227|401893007|Rangers @ Blues|NYR|STL|Joonas Korpisalo|3069266|Confirmed|Joel Hofer|4587909|Confirmed|FINAL
+2026-12-28T01:05:37Z|20261227|401893006|Oilers @ Blue Jackets|EDM|CBJ|Devon Levi|4894487|Confirmed|Cam Talbot|5734|Confirmed|IN_PROGRESS
+2026-12-28T01:05:37Z|20261227|401893008|Stars @ Canadiens|DAL|MTL|Jake Oettinger|4196914|Confirmed|Jacob Fowler|5188437|Confirmed|IN_PROGRESS
+2026-12-28T01:05:37Z|20261227|401893009|Bruins @ Devils|BOS|NJ|Michael DiPietro|4392765|Confirmed|Jake Allen|5111|Confirmed|IN_PROGRESS
+2026-12-28T01:05:37Z|20261227|401893010|Senators @ Islanders|OTT|NYI|Linus Ullmark|3069285|Confirmed|Semyon Varlamov|3759|Confirmed|IN_PROGRESS
+2026-12-28T01:05:37Z|20261227|401893011|Avalanche @ Ducks|COL|ANA|Scott Wedgewood|5622|Confirmed|Ville Husso|3151137|Confirmed|SCHEDULED
