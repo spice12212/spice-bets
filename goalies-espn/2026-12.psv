@@ -533,3 +533,9 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-29T17:33:05Z|20261230|401893030|Capitals @ Islanders|WSH|NYI|Logan Thompson|4272888|Confirmed|Ilya Sorokin|3151981|Confirmed|SCHEDULED
 2026-12-29T17:33:05Z|20261230|401893032|Oilers @ Bruins|EDM|BOS|Devon Levi|4894487|Expected|Michael DiPietro|4392765|Confirmed|SCHEDULED
 2026-12-29T17:33:05Z|20261231|401893038|Capitals @ Blue Jackets|WSH|CBJ|Charlie Lindgren|3095975|Confirmed|Jet Greaves|4894366|Expected|SCHEDULED
+2026-12-29T22:48:54Z|20261229|401893019|Blue Jackets @ Canadiens|CBJ|MTL|Jet Greaves|4894366|Confirmed|Jakub Dobes|4697686|Confirmed|SCHEDULED
+2026-12-29T22:48:54Z|20261229|401893026|Blues @ Avalanche|STL|COL|Joel Hofer|4587909|Expected|Scott Wedgewood|5622|Confirmed|SCHEDULED
+2026-12-29T22:48:54Z|20261229|401893027|Devils @ Utah|NJ|UTA|Connor Hellebuyck|3020225|Confirmed|Karel Vejmelka|3942065|Confirmed|SCHEDULED
+2026-12-29T22:48:54Z|20261229|401893028|Flyers @ Kraken|PHI|SEA|Dan Vladar|3942459|Confirmed|Philipp Grubauer|5657|Expected|SCHEDULED
+2026-12-29T22:48:54Z|20261229|401893029|Maple Leafs @ Ducks|TOR|ANA|Anthony Stolarz|3067313|Expected|Lukas Dostal|4588165|Confirmed|SCHEDULED
+2026-12-29T22:48:54Z|20261231|401891812|Avalanche @ Utah|COL|UTA|Scott Wedgewood|5622|Expected|Karel Vejmelka|3942065|Confirmed|SCHEDULED
