@@ -550,3 +550,8 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-30T03:03:14Z|20261229|401893027|Devils @ Utah|NJ|UTA|Connor Hellebuyck|3020225|Confirmed|Karel Vejmelka|3942065|Confirmed|END_PERIOD
 2026-12-30T03:03:14Z|20261229|401893028|Flyers @ Kraken|PHI|SEA|Dan Vladar|3942459|Confirmed|Philipp Grubauer|5657|Confirmed|IN_PROGRESS
 2026-12-30T03:03:14Z|20261229|401893029|Maple Leafs @ Ducks|TOR|ANA|Anthony Stolarz|3067313|Confirmed|Lukas Dostal|4588165|Confirmed|SCHEDULED
+2026-12-30T10:30:54Z|20270101|401893042|Panthers @ Predators|FLA|NSH|Jacob Markstrom|5452|Expected|Juuse Saros|3042109|Expected|SCHEDULED
+2026-12-30T10:30:54Z|20270101|401893043|Bruins @ Blackhawks|BOS|CHI|Jeremy Swayman|4712036|Expected|Spencer Knight|4565234|Expected|SCHEDULED
+2026-12-30T10:30:54Z|20270101|401893044|Devils @ Ducks|NJ|ANA|Connor Hellebuyck|3020225|Expected|Lukas Dostal|4588165|Expected|SCHEDULED
+2026-12-30T10:30:54Z|20270101|401893045|Flyers @ Sharks|PHI|SJ|Joseph Woll|4271575|Expected|Alex Nedeljkovic|3114994|Expected|SCHEDULED
+2026-12-30T10:30:54Z|20270101|401893046|Wild @ Penguins|MIN|PIT|Jesper Wallstedt|4874737|Expected|Sergei Murashov|5188366|Expected|SCHEDULED
