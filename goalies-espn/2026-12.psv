@@ -556,3 +556,7 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-30T10:30:54Z|20270101|401893045|Flyers @ Sharks|PHI|SJ|Joseph Woll|4271575|Expected|Alex Nedeljkovic|3114994|Expected|SCHEDULED
 2026-12-30T10:30:54Z|20270101|401893046|Wild @ Penguins|MIN|PIT|Jesper Wallstedt|4874737|Expected|Sergei Murashov|5188366|Expected|SCHEDULED
 2026-12-30T17:54:39Z|20261230|401893031|Sabres @ Panthers|BUF|FLA|Ukko-Pekka Luukkonen|4233889|Confirmed|Jacob Markstrom|5452|Confirmed|SCHEDULED
+2026-12-30T23:18:54Z|20261230|401893030|Capitals @ Islanders|WSH|NYI|Logan Thompson|4272888|Confirmed|Ilya Sorokin|3151981|Confirmed|IN_PROGRESS
+2026-12-30T23:18:54Z|20261230|401893032|Oilers @ Bruins|EDM|BOS|Devon Levi|4894487|Confirmed|Michael DiPietro|4392765|Confirmed|SCHEDULED
+2026-12-30T23:18:54Z|20261230|401893033|Kraken @ Canucks|SEA|VAN|Joey Daccord|3942073|Expected|Leevi Merilainen|4894703|Confirmed|SCHEDULED
+2026-12-30T23:18:54Z|20261230|401893034|Maple Leafs @ Kings|TOR|LA|Sergei Bobrovsky|5571|Expected|Anton Forsberg|3036851|Confirmed|SCHEDULED
