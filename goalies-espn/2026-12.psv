@@ -539,3 +539,14 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-29T22:48:54Z|20261229|401893028|Flyers @ Kraken|PHI|SEA|Dan Vladar|3942459|Confirmed|Philipp Grubauer|5657|Expected|SCHEDULED
 2026-12-29T22:48:54Z|20261229|401893029|Maple Leafs @ Ducks|TOR|ANA|Anthony Stolarz|3067313|Expected|Lukas Dostal|4588165|Confirmed|SCHEDULED
 2026-12-29T22:48:54Z|20261231|401891812|Avalanche @ Utah|COL|UTA|Scott Wedgewood|5622|Expected|Karel Vejmelka|3942065|Confirmed|SCHEDULED
+2026-12-30T03:03:14Z|20261229|401893019|Blue Jackets @ Canadiens|CBJ|MTL|Jet Greaves|4894366|Confirmed|Jakub Dobes|4697686|Confirmed|FINAL
+2026-12-30T03:03:14Z|20261229|401893020|Stars @ Senators|DAL|OTT|Jake Oettinger|4196914|Confirmed|Linus Ullmark|3069285|Confirmed|FINAL
+2026-12-30T03:03:14Z|20261229|401893021|Predators @ Lightning|NSH|TB|Juuse Saros|3042109|Confirmed|Dennis Hildeby|5174160|Confirmed|FINAL
+2026-12-30T03:03:14Z|20261229|401893022|Red Wings @ Rangers|DET|NYR|Daniil Tarasov|4587994|Confirmed|Dylan Garand|4697705|Confirmed|FINAL
+2026-12-30T03:03:14Z|20261229|401893023|Hurricanes @ Penguins|CAR|PIT|Brandon Bussi|4996097|Confirmed|Sergei Murashov|5188366|Confirmed|FINAL
+2026-12-30T03:03:14Z|20261229|401893024|Golden Knights @ Blackhawks|VGK|CHI|Adin Hill|3939714|Confirmed|Spencer Knight|4565234|Confirmed|IN_PROGRESS
+2026-12-30T03:03:14Z|20261229|401893025|Sharks @ Flames|SJ|CGY|Eric Comrie|3042057|Confirmed|Dustin Wolf|4587952|Confirmed|END_PERIOD
+2026-12-30T03:03:14Z|20261229|401893026|Blues @ Avalanche|STL|COL|Joel Hofer|4587909|Confirmed|Scott Wedgewood|5622|Confirmed|END_PERIOD
+2026-12-30T03:03:14Z|20261229|401893027|Devils @ Utah|NJ|UTA|Connor Hellebuyck|3020225|Confirmed|Karel Vejmelka|3942065|Confirmed|END_PERIOD
+2026-12-30T03:03:14Z|20261229|401893028|Flyers @ Kraken|PHI|SEA|Dan Vladar|3942459|Confirmed|Philipp Grubauer|5657|Confirmed|IN_PROGRESS
+2026-12-30T03:03:14Z|20261229|401893029|Maple Leafs @ Ducks|TOR|ANA|Anthony Stolarz|3067313|Confirmed|Lukas Dostal|4588165|Confirmed|SCHEDULED
