@@ -560,3 +560,9 @@ stamp|date|espnId|game|awayAbbr|homeAbbr|awayG|awayGId|awayStat|homeG|homeGId|ho
 2026-12-30T23:18:54Z|20261230|401893032|Oilers @ Bruins|EDM|BOS|Devon Levi|4894487|Confirmed|Michael DiPietro|4392765|Confirmed|SCHEDULED
 2026-12-30T23:18:54Z|20261230|401893033|Kraken @ Canucks|SEA|VAN|Joey Daccord|3942073|Expected|Leevi Merilainen|4894703|Confirmed|SCHEDULED
 2026-12-30T23:18:54Z|20261230|401893034|Maple Leafs @ Kings|TOR|LA|Sergei Bobrovsky|5571|Expected|Anton Forsberg|3036851|Confirmed|SCHEDULED
+2026-12-31T03:44:05Z|20261230|401893030|Capitals @ Islanders|WSH|NYI|Logan Thompson|4272888|Confirmed|Ilya Sorokin|3151981|Confirmed|FINAL
+2026-12-31T03:44:05Z|20261230|401893031|Sabres @ Panthers|BUF|FLA|Ukko-Pekka Luukkonen|4233889|Confirmed|Jacob Markstrom|5452|Confirmed|FINAL
+2026-12-31T03:44:05Z|20261230|401893032|Oilers @ Bruins|EDM|BOS|Devon Levi|4894487|Confirmed|Michael DiPietro|4392765|Confirmed|FINAL
+2026-12-31T03:44:05Z|20261230|401893033|Kraken @ Canucks|SEA|VAN|Joey Daccord|3942073|Confirmed|Leevi Merilainen|4894703|Confirmed|IN_PROGRESS
+2026-12-31T03:44:05Z|20261230|401893034|Maple Leafs @ Kings|TOR|LA|Sergei Bobrovsky|5571|Confirmed|Anton Forsberg|3036851|Confirmed|IN_PROGRESS
+2026-12-31T03:44:05Z|20261231|401891812|Avalanche @ Utah|COL|UTA|Scott Wedgewood|5622|Confirmed|Karel Vejmelka|3942065|Confirmed|SCHEDULED
